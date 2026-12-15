@@ -1,0 +1,373 @@
+
+[2026-11-11 08:04 AM] Dev Agent: Analyzed existing project structure to identify immediate code optimizations and fix potential runtime errors in core modules without restarting or interrupting the current continuous work session.
+[2026-11-11 08:05:24] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:06:24] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:07:53] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:09:53] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:11:57] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:14:01] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:16:04] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:18:08] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:20:12] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:22:16] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:24:19] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:26:23] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:28:27] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:30:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:31:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:32:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:33:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:34:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:35:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:36:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:37:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:38:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:39:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:40:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:41:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:42:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:43:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:44:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:45:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:46:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:47:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:48:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:49:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:50:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:51:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:52:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:53:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:54:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:55:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:56:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:57:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:58:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 08:59:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 09:00:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 09:01:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 09:02:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 09:03:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 09:04:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 09:05:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-11 09:06:31] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 21:45:55] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-23 21:51:07] [SystemMonitor] High GPU alert: 95.0%
+[2026-11-23 21:51:09] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-23 21:51:29] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 21:52:29] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 21:53:29] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 21:54:29] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 21:55:29] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 21:56:29] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 22:15:32] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-23 22:18:48] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 22:20:48] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 22:45:15] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 22:46:15] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 22:47:05] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-23 22:47:15] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 22:48:15] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 22:49:15] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 22:52:18] [SystemMonitor] High GPU alert: 95.0%
+[2026-11-23 22:52:28] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 22:53:28] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 22:54:28] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 22:55:28] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 22:56:28] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 22:57:28] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 22:57:28] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-23 22:58:28] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 22:59:28] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:00:28] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:02:24] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:02:54] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-23 23:03:24] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:04:24] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:05:24] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:06:24] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:07:24] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:08:14] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-23 23:08:24] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:09:24] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:10:24] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:12:17] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:13:17] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:14:17] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:15:17] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:16:17] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:17:17] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:18:17] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:19:17] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:20:17] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:22:12] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:23:12] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:24:12] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:25:12] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:26:12] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:27:12] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:28:12] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:28:12] [SystemMonitor] High GPU alert: 95.0%
+[2026-11-23 23:29:12] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:29:56] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-23 23:30:12] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:32:04] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:32:59] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:33:04] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:33:34] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-23 23:34:04] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:35:04] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:36:04] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:37:04] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:38:04] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:38:34] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-23 23:39:04] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:40:04] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:42:00] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:43:00] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:43:40] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-23 23:44:00] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:45:00] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:46:00] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:47:00] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:48:00] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:49:00] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:50:00] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:51:53] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:52:53] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:53:53] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:54:53] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:55:53] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:56:53] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:57:53] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:58:53] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-23 23:59:53] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-24 00:01:49] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-24 00:40:54] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-24 01:08:15] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-24 03:11:53] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-24 03:17:22] [SystemMonitor] High GPU alert: 95.0%
+[2026-11-24 03:21:30] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-24 03:25:32] [SystemMonitor] High GPU alert: 95.0%
+[2026-11-24 03:29:32] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-24 03:34:19] [Vision/ScreenProcessor] camera_snapshot action handler invoked.
+[2026-11-24 03:34:19] [Vision/ScreenProcessor] Capturing frame from camera index 0 using backend CAP_ANY
+[2026-11-24 03:34:19] [Vision/ScreenProcessor] Frame acquisition failed for index 0 (CAP_ANY). Initiating automatic re-probing...
+[2026-11-24 03:34:19] [Vision/ScreenProcessor] Auto-detecting camera devices across backends: ['CAP_DSHOW', 'CAP_MSMF', 'CAP_ANY']...
+[2026-11-24 03:34:22] [Vision/ScreenProcessor] No operational camera detected — falling back to index 0 with CAP_ANY
+[2026-11-24 03:34:22] [Vision/ScreenProcessor] Saved config key 'camera_index': 0
+[2026-11-24 03:34:22] [Vision/ScreenProcessor] Saved config key 'camera_backend': CAP_ANY
+[2026-11-24 03:34:22] [Vision/ScreenProcessor] Camera capture failed after auto-reprobing all available devices and backends.
+[2026-11-24 03:34:22] [Vision/ScreenProcessor] ERROR in camera_snapshot_action: Camera snapshot failed: Camera capture returned no frame after re-probing all backends.
+[2026-11-24 03:34:22] [Outcome] FAILED: action=camera_snapshot, reason=Camera capture returned no frame after re-probing all backends., facts={}
+[2026-11-24 03:34:23] [Outcome] ASK: action=desktop_control, question='status' is not a desktop action - did you mean 'stats'?, facts={'said': 'status'}
+[2026-11-24 03:34:23] [Outcome] ASK: action=computer_settings, question='status' does not match any computer action - the closest are: restart, open_settings, snap_left, save, close_tab. Which was meant?, facts={'said': 'status'}
+[2026-11-24 03:34:23] [EliteOptimizer] Elite system optimizer invoked with mode: full
+[2026-11-24 03:34:24] [EliteOptimizer] Elite System Optimization Report:
+• Mode: Full
+• CPU Usage: 38.4%
+• RAM Usage: 51.0% (15.63 GB free)
+• Actions: Garbage collection freed 337 objects, Long-term memory store is within optimal limits
+[2026-11-24 03:34:24] [Outcome] DONE: action=elite_optimizer, facts={'summary': 'System optimization complete, sir. CPU is at 38.4 percent, RAM usage is 51.0 percent with 15.63 gigabytes free. All memory and process parameters are operating at elite levels.', 'cpu': 38.4, 'ram': 51.0}
+[2026-11-24 04:14:42] [SystemMonitor] High GPU alert: 98.0%
+[2026-11-24 04:17:31] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-24 04:20:45] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-24 04:21:45] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-24 04:22:35] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-24 04:22:45] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-24 04:23:45] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-24 04:28:56] [SystemMonitor] High GPU alert: 95.0%
+[2026-11-24 04:31:01] [SystemMonitor] High GPU alert: 98.0%
+[2026-11-24 04:33:46] [SystemMonitor] High GPU alert: 95.0%
+[2026-11-24 04:34:13] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-24 04:36:14] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-24 04:36:14] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-24 04:36:54] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-24 04:38:18] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-24 04:40:21] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-24 04:42:25] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-24 04:42:43] [SystemMonitor] High GPU alert: 95.0%
+[2026-11-24 04:42:45] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-24 04:56:38] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-24 04:59:51] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-24 05:00:51] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-24 05:01:51] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-24 05:02:11] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-24 05:02:51] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-24 20:14:16] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-24 20:19:02] [SystemMonitor] High GPU alert: 95.0%
+[2026-11-24 20:25:05] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-24 20:31:38] [SystemMonitor] High GPU alert: 97.0%
+[2026-11-24 20:33:36] [SystemMonitor] High GPU alert: 97.0%
+[2026-11-24 20:43:23] [SystemMonitor] High GPU alert: 95.0%
+[2026-11-24 20:57:21] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-24 21:05:55] [SystemMonitor] High GPU alert: 97.0%
+[2026-11-24 21:11:02] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-24 21:13:48] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-24 21:16:31] [SystemMonitor] High GPU alert: 97.0%
+[2026-11-24 21:20:18] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-24 21:26:12] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-24 21:36:54] [SystemMonitor] High GPU alert: 99.0%
+[2026-11-24 21:41:53] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-25 12:55:06] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-25 13:00:19] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-25 13:08:07] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-25 13:09:07] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-25 13:10:07] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-25 13:48:37] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-25 14:04:18] [SystemMonitor] High GPU alert: 100.0%
+[2026-11-25 14:04:58] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-25 14:05:58] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-25 14:06:58] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-25 14:07:58] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-25 14:08:58] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-25 14:09:28] [SystemMonitor] High GPU alert: 97.0%
+[2026-11-25 14:10:18] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-25 14:11:18] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-25 14:13:33] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-25 14:15:46] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-25 14:16:16] [SystemMonitor] High GPU alert: 97.0%
+[2026-11-25 14:16:46] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-25 22:58:51] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-25 22:59:55] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-25 23:22:21] [Vision/ScreenProcessor] camera_snapshot action handler invoked.
+[2026-11-25 23:22:21] [Vision/ScreenProcessor] Capturing frame from camera index 0 using backend CAP_ANY
+[2026-11-25 23:22:21] [Vision/ScreenProcessor] Frame acquisition failed for index 0 (CAP_ANY). Initiating automatic re-probing...
+[2026-11-25 23:22:21] [Vision/ScreenProcessor] Auto-detecting camera devices across backends: ['CAP_DSHOW', 'CAP_MSMF', 'CAP_ANY']...
+[2026-11-25 23:22:24] [Vision/ScreenProcessor] No operational camera detected — falling back to index 0 with CAP_ANY
+[2026-11-25 23:22:24] [Vision/ScreenProcessor] Saved config key 'camera_index': 0
+[2026-11-25 23:22:24] [Vision/ScreenProcessor] Saved config key 'camera_backend': CAP_ANY
+[2026-11-25 23:22:24] [Vision/ScreenProcessor] Camera capture failed after auto-reprobing all available devices and backends.
+[2026-11-25 23:22:24] [Vision/ScreenProcessor] ERROR in camera_snapshot_action: Camera snapshot failed: Camera capture returned no frame after re-probing all backends.
+[2026-11-25 23:22:24] [Outcome] FAILED: action=camera_snapshot, reason=Camera capture returned no frame after re-probing all backends., facts={}
+[2026-11-25 23:22:25] [Outcome] ASK: action=computer_settings, question='' does not match any computer action - the closest are: brightness_down, brightness_up, close_app, close_tab, close_window, copy, cut, dark_mode, enter, escape, file_explorer, find_on_page. Which was meant?, facts={'said': ''}
+[2026-11-25 23:22:25] [Outcome] FAILED: action=desktop_control, reason=no action was given - choose one of: wallpaper, wallpaper_url, current_wallpaper, organize, clean, list, stats, facts={}
+[2026-11-25 23:22:25] [EliteOptimizer] Elite system optimizer invoked with mode: full
+[2026-11-25 23:22:25] [EliteOptimizer] Elite System Optimization Report:
+• Mode: Full
+• CPU Usage: 16.2%
+• RAM Usage: 31.2% (21.96 GB free)
+• Actions: Garbage collection freed 20 objects, Long-term memory store is within optimal limits
+[2026-11-25 23:22:25] [Outcome] DONE: action=elite_optimizer, facts={'summary': 'System optimization complete, sir. CPU is at 16.2 percent, RAM usage is 31.2 percent with 21.96 gigabytes free. All memory and process parameters are operating at elite levels.', 'cpu': 16.2, 'ram': 31.2}
+[2026-11-25 23:25:02] [Vision/ScreenProcessor] camera_snapshot action handler invoked.
+[2026-11-25 23:25:02] [Vision/ScreenProcessor] Capturing frame from camera index 0 using backend CAP_ANY
+[2026-11-25 23:25:02] [Vision/ScreenProcessor] Frame acquisition failed for index 0 (CAP_ANY). Initiating automatic re-probing...
+[2026-11-25 23:25:02] [Vision/ScreenProcessor] Auto-detecting camera devices across backends: ['CAP_DSHOW', 'CAP_MSMF', 'CAP_ANY']...
+[2026-11-25 23:25:05] [Vision/ScreenProcessor] No operational camera detected — falling back to index 0 with CAP_ANY
+[2026-11-25 23:25:05] [Vision/ScreenProcessor] Saved config key 'camera_index': 0
+[2026-11-25 23:25:05] [Vision/ScreenProcessor] Saved config key 'camera_backend': CAP_ANY
+[2026-11-25 23:25:05] [Vision/ScreenProcessor] Camera capture failed after auto-reprobing all available devices and backends.
+[2026-11-25 23:25:05] [Vision/ScreenProcessor] ERROR in camera_snapshot_action: Camera snapshot failed: Camera capture returned no frame after re-probing all backends.
+[2026-11-25 23:25:05] [Outcome] FAILED: action=camera_snapshot, reason=Camera capture returned no frame after re-probing all backends., facts={}
+[2026-11-25 23:25:06] [Outcome] ASK: action=computer_settings, question='' does not match any computer action - the closest are: brightness_down, brightness_up, close_app, close_tab, close_window, copy, cut, dark_mode, enter, escape, file_explorer, find_on_page. Which was meant?, facts={'said': ''}
+[2026-11-25 23:25:06] [Outcome] FAILED: action=desktop_control, reason=no action was given - choose one of: wallpaper, wallpaper_url, current_wallpaper, organize, clean, list, stats, facts={}
+[2026-11-25 23:25:06] [EliteOptimizer] Elite system optimizer invoked with mode: full
+[2026-11-25 23:25:06] [EliteOptimizer] Elite System Optimization Report:
+• Mode: Full
+• CPU Usage: 29.6%
+• RAM Usage: 42.3% (18.4 GB free)
+• Actions: Garbage collection freed 0 objects, Long-term memory store is within optimal limits
+[2026-11-25 23:25:06] [Outcome] DONE: action=elite_optimizer, facts={'summary': 'System optimization complete, sir. CPU is at 29.6 percent, RAM usage is 42.3 percent with 18.4 gigabytes free. All memory and process parameters are operating at elite levels.', 'cpu': 29.6, 'ram': 42.3}
+[2026-11-25 23:27:40] [Vision/ScreenProcessor] camera_snapshot action handler invoked.
+[2026-11-25 23:27:40] [Vision/ScreenProcessor] Capturing frame from camera index 0 using backend CAP_ANY
+[2026-11-25 23:27:40] [Vision/ScreenProcessor] Frame acquisition failed for index 0 (CAP_ANY). Initiating automatic re-probing...
+[2026-11-25 23:27:40] [Vision/ScreenProcessor] Auto-detecting camera devices across backends: ['CAP_DSHOW', 'CAP_MSMF', 'CAP_ANY']...
+[2026-11-25 23:27:43] [Vision/ScreenProcessor] No operational camera detected — falling back to index 0 with CAP_ANY
+[2026-11-25 23:27:43] [Vision/ScreenProcessor] Saved config key 'camera_index': 0
+[2026-11-25 23:27:43] [Vision/ScreenProcessor] Saved config key 'camera_backend': CAP_ANY
+[2026-11-25 23:27:43] [Vision/ScreenProcessor] Camera capture failed after auto-reprobing all available devices and backends.
+[2026-11-25 23:27:43] [Vision/ScreenProcessor] ERROR in camera_snapshot_action: Camera snapshot failed: Camera capture returned no frame after re-probing all backends.
+[2026-11-25 23:27:43] [Outcome] FAILED: action=camera_snapshot, reason=Camera capture returned no frame after re-probing all backends., facts={}
+[2026-11-25 23:27:44] [Outcome] FAILED: action=desktop_control, reason=no action was given - choose one of: wallpaper, wallpaper_url, current_wallpaper, organize, clean, list, stats, facts={}
+[2026-11-25 23:27:44] [EliteOptimizer] Elite system optimizer invoked with mode: full
+[2026-11-25 23:27:44] [EliteOptimizer] Elite System Optimization Report:
+• Mode: Full
+• CPU Usage: 18.9%
+• RAM Usage: 43.8% (17.92 GB free)
+• Actions: Garbage collection freed 0 objects, Long-term memory store is within optimal limits
+[2026-11-25 23:27:44] [Outcome] DONE: action=elite_optimizer, facts={'summary': 'System optimization complete, sir. CPU is at 18.9 percent, RAM usage is 43.8 percent with 17.92 gigabytes free. All memory and process parameters are operating at elite levels.', 'cpu': 18.9, 'ram': 43.8}
+[2026-11-26 00:28:52] [Vision/ScreenProcessor] camera_snapshot action handler invoked.
+[2026-11-26 00:28:52] [Vision/ScreenProcessor] Capturing frame from camera index 0 using backend CAP_ANY
+[2026-11-26 00:28:52] [Vision/ScreenProcessor] Frame acquisition failed for index 0 (CAP_ANY). Initiating automatic re-probing...
+[2026-11-26 00:28:52] [Vision/ScreenProcessor] Auto-detecting camera devices across backends: ['CAP_DSHOW', 'CAP_MSMF', 'CAP_ANY']...
+[2026-11-26 00:28:55] [Vision/ScreenProcessor] No operational camera detected — falling back to index 0 with CAP_ANY
+[2026-11-26 00:28:55] [Vision/ScreenProcessor] Saved config key 'camera_index': 0
+[2026-11-26 00:28:55] [Vision/ScreenProcessor] Saved config key 'camera_backend': CAP_ANY
+[2026-11-26 00:28:55] [Vision/ScreenProcessor] Camera capture failed after auto-reprobing all available devices and backends.
+[2026-11-26 00:28:55] [Vision/ScreenProcessor] ERROR in camera_snapshot_action: Camera snapshot failed: Camera capture returned no frame after re-probing all backends.
+[2026-11-26 00:28:55] [Outcome] FAILED: action=camera_snapshot, reason=Camera capture returned no frame after re-probing all backends., facts={}
+[2026-11-26 00:28:56] [Outcome] FAILED: action=desktop_control, reason=no action was given - choose one of: wallpaper, wallpaper_url, current_wallpaper, organize, clean, list, stats, facts={}
+[2026-11-26 00:28:56] [EliteOptimizer] Elite system optimizer invoked with mode: full
+[2026-11-26 00:28:56] [EliteOptimizer] Elite System Optimization Report:
+• Mode: Full
+• CPU Usage: 42.5%
+• RAM Usage: 41.5% (18.68 GB free)
+• Actions: Garbage collection freed 0 objects, Long-term memory store is within optimal limits
+[2026-11-26 00:28:56] [Outcome] DONE: action=elite_optimizer, facts={'summary': 'System optimization complete, sir. CPU is at 42.5 percent, RAM usage is 41.5 percent with 18.68 gigabytes free. All memory and process parameters are operating at elite levels.', 'cpu': 42.5, 'ram': 41.5}
+[2026-11-26 02:17:10] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-26 02:18:00] [SystemMonitor] High GPU alert: 100.0%
+[2026-11-26 02:18:08] [SystemMonitor] High GPU alert: 100.0%
+[2026-11-26 02:18:10] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-26 02:37:42] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-26 02:38:45] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-26 03:45:04] [SystemMonitor] High GPU alert: 97.0%
+[2026-11-26 23:34:23] [SystemMonitor] High GPU alert: 95.0%
+[2026-11-26 23:36:45] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-26 23:46:47] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-26 23:47:47] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-26 23:48:47] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-26 23:49:47] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-26 23:50:47] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-26 23:51:47] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-26 23:52:47] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-26 23:53:47] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-26 23:56:01] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-27 00:01:00] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-27 00:02:00] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-27 00:03:00] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-27 00:04:00] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-27 00:29:41] [SystemMonitor] High GPU alert: 96.0%
+[2026-11-28 21:44:19] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-11-28 21:45:19] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-01 18:36:07] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-01 18:46:14] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-01 18:47:15] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-01 18:48:15] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-01 18:49:15] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-01 18:50:15] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-01 18:53:29] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-01 18:54:29] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-01 18:55:29] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-01 18:56:29] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-01 18:57:29] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-01 18:58:29] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-01 18:59:29] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-01 19:00:29] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-01 19:01:29] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-01 19:03:24] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-01 19:04:24] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-02 11:41:18] [Vision/ScreenProcessor] Screen capture completed successfully.
+[2026-12-02 11:41:51] [EliteOptimizer] Elite system optimizer invoked with mode: full
+[2026-12-02 11:41:51] [EliteOptimizer] Elite System Optimization Report:
+• Mode: Full
+• CPU Usage: 4.9%
+• RAM Usage: 29.6% (22.46 GB free)
+• Actions: Garbage collection freed 669 objects, Long-term memory store is within optimal limits
+[2026-12-02 11:41:51] [Outcome] DONE: action=elite_optimizer, facts={'summary': 'System optimization complete, sir. CPU is at 4.9 percent, RAM usage is 29.6 percent with 22.46 gigabytes free. All memory and process parameters are operating at elite levels.', 'cpu': 4.9, 'ram': 29.6}
+[2026-12-02 11:41:55] [EliteOptimizer] Elite system optimizer invoked with mode: memory
+[2026-12-02 11:41:56] [EliteOptimizer] Elite System Optimization Report:
+• Mode: Memory
+• CPU Usage: 11.2%
+• RAM Usage: 29.6% (22.46 GB free)
+• Actions: Garbage collection freed 31 objects, Long-term memory store is within optimal limits
+[2026-12-02 11:41:56] [Outcome] DONE: action=elite_optimizer, facts={'summary': 'System optimization complete, sir. CPU is at 11.2 percent, RAM usage is 29.6 percent with 22.46 gigabytes free. All memory and process parameters are operating at elite levels.', 'cpu': 11.2, 'ram': 29.6}
+[2026-12-02 11:49:25] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-02 12:50:22] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-04 21:07:39] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-04 21:08:39] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-04 21:09:39] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-04 21:10:39] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-04 21:11:39] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-04 21:12:39] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-04 21:13:39] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-04 21:14:39] [ProactiveEngine] Background status check executed (proactive trigger suppressed).
+[2026-12-05 13:11:11] [ProactiveEngine] Background status check executed (proactive trigger suppressed).

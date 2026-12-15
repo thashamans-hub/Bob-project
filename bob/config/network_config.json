@@ -1,0 +1,84 @@
+{
+  "project_root": "C:\\Users\\Genc\\Desktop\\Bob",
+  "main_entry_point": "main.py",
+  "api_settings": {
+    "provider": "openrouter",
+    "model": "google/gemini-2.0-flash-exp:free",
+    "api_key_env_var": "OPENROUTER_API_KEY",
+    "temperature": 0.7,
+    "max_tokens": 4096
+  },
+  "llm_client_config": {
+    "use_system_prompt": true,
+    "system_prompt_file": null,
+    "context_window": 128000,
+    "tools_enabled": true
+  },
+  "vision_config": {
+    "enable_image_input": true,
+    "image_processor_path": "core/viseme.py",
+    "max_image_size_bytes": 8388608
+  },
+  "audio_config": {
+    "stt_provider": "whisper",
+    "tt providers_allowed": ["elevenlabs", "piper", "system"],
+    "default_tts_model": "elevenlabs",
+    "audio_device_manager_path": "core/audio_devices.py",
+    "relay_phone_audio_enabled": true
+  },
+  "memory_config": {
+    "long_term_file": "C:\\Users\\Genc\\Desktop\\Bob\\memory\\long_term.json",
+    "session_history_file": "C:\\Users\\Genc\\Desktop\\Bob\\memory\\session_history.jsonl",
+    "max_session_tokens": 50000,
+    "auto_summarize_interval_seconds": 3600
+  },
+  "tool_actions": {
+    "screen_processor_path": "actions/screen_processor.py",
+    "flight_finder_path": "actions/flight_finder.py",
+    "web_search_path": "actions/web_search.py",
+    "video_player_path": "actions/video_player.py",
+    "youtube_video_path": "actions/youtube_video.py",
+    "send_message_path": "actions/send_message.py",
+    "open_app_path": "actions/open_app.py",
+    "file_controller_path": "actions/file_controller.py",
+    "code_helper_path": "actions/code_helper.py",
+    "game_updater_path": "actions/game_updater.py",
+    "computer_settings_path": "actions/computer_settings.py",
+    "desktop_path": "actions/desktop.py",
+    "file_processor_path": "actions/file_processor.py",
+    "reminder_path": "actions/reminder.py"
+  },
+  "providers": {
+    "llm_openai_path": "providers/llm_openai.py",
+    "llm_gemini_path": "core/gemini.py",
+    "tts_elevenlabs_path": "providers/tts_elevenlabs.py",
+    "tts_piper_path": "providers/tts_piper.py",
+    "tts_system_path": "providers/tts_system.py",
+    "stt_whisper_path": "providers/stt_whisper.py",
+    "schema_path": "providers/schema.py",
+    "base_provider_path": "providers/base.py",
+    "llm_client_path": "core/llm_client.py"
+  },
+  "core_modules": {
+    "avatar_mesh_path": "core/avatar_mesh.py",
+    "avatar_path": "core/avatar.py",
+    "outcome_path": "core/outcome.py",
+    "echo_path": "core/echo.py",
+    "code_checks_path": "core/code_checks.py",
+    "appidentity_path": "core/appidentity.py",
+    "plugin_loader_path": "core/plugin_loader.py"
+  },
+  "system_modes": {
+    "proactive_mode_path": "_run_proactive_mode",
+    "background_monitor_path": "_run_background_monitor",
+    "system_monitor_path": "_run_system_monitor",
+    "engine_mode_function": "_engine_mode",
+    "relay_phone_audio_function": "_relay_phone_audio"
+  },
+  "networking": {
+    "remote_host_env_var": "TAILESCALE_IP",
+    "remote_port": 8000,
+    "websocket_timeout_seconds": 30,
+    "heartbeat_interval_seconds": 5
+  }
+}

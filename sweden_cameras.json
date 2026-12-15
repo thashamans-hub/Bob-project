@@ -1,0 +1,5225 @@
+{
+  "catalog_version": "2.7.0",
+  "attribution": "Kuraterade platser är öppna, offentligt dokumenterade kameraplaceringar. Livebilder kommer från Trafikverket via LiveTrafik och från WebcamCollections (se kartans källfilter). Inga privata eller lösenordsskyddade kameror ingår. En post utan verifierad bildadress visas som plats med länk till en offentlig källa — aldrig som påstådd live-feed.",
+  "sweden_camera_locations": [
+    {
+      "name": "Stockholm Central Station",
+      "location": "Stockholm",
+      "coordinates": {
+        "latitude": 59.3293,
+        "longitude": 18.0686
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Main station with multiple camera feeds"
+    },
+    {
+      "name": "Stockholm City Hall",
+      "location": "Stockholm",
+      "coordinates": {
+        "latitude": 59.3267,
+        "longitude": 18.0714
+      },
+      "type": "government",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Open to public access"
+    },
+    {
+      "name": "Gamla Stan Old Town",
+      "location": "Stockholm",
+      "coordinates": {
+        "latitude": 59.3247,
+        "longitude": 18.0719
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Historic district with publicly listed camera viewpoints"
+    },
+    {
+      "name": "Vasa Museum",
+      "location": "Stockholm",
+      "coordinates": {
+        "latitude": 59.3241,
+        "longitude": 18.0869
+      },
+      "type": "museum",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Famous ship museum with camera access"
+    },
+    {
+      "name": "Arendalsvegen",
+      "location": "Oslo, Norge (gränsnära)",
+      "coordinates": {
+        "latitude": 60.58,
+        "longitude": 10.42
+      },
+      "type": "bridge",
+      "status": "available",
+      "country": "NO",
+      "notes": "Large bridge with multiple camera feeds. Outside Sweden — excluded from Swedish camera totals."
+    },
+    {
+      "name": "Arlanda Airport",
+      "location": "Stockholm area",
+      "coordinates": {
+        "latitude": 59.6519,
+        "longitude": 17.9186
+      },
+      "type": "airport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "International airport with extensive camera coverage"
+    },
+    {
+      "name": "Kungsträdgården Park",
+      "location": "Stockholm",
+      "coordinates": {
+        "latitude": 59.3308,
+        "longitude": 18.0625
+      },
+      "type": "park",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Popular public park with camera coverage"
+    },
+    {
+      "name": "Slussen District",
+      "location": "Stockholm",
+      "coordinates": {
+        "latitude": 59.3172,
+        "longitude": 18.0736
+      },
+      "type": "historic_district",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Redesigned waterfront with camera coverage"
+    },
+    {
+      "name": "Solna Centrum",
+      "location": "Solna (Stockholm suburbs)",
+      "coordinates": {
+        "latitude": 59.367,
+        "longitude": 17.8971
+      },
+      "type": "shopping_center",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Large shopping mall with camera feeds"
+    },
+    {
+      "name": "Hisingen Bridge area",
+      "location": "Gothenburg",
+      "coordinates": {
+        "latitude": 57.7069,
+        "longitude": 11.9667
+      },
+      "type": "bridge_area",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://api.livetrafik.com/api/v1/cameras/?country=SE",
+      "notes": "Major road with camera monitoring"
+    },
+    {
+      "name": "Gothenburg Central Station",
+      "location": "Gothenburg",
+      "coordinates": {
+        "latitude": 57.7089,
+        "longitude": 11.9746
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub with nearby public webcams"
+    },
+    {
+      "name": "Malmö Central Station",
+      "location": "Malmö",
+      "coordinates": {
+        "latitude": 55.6092,
+        "longitude": 13.001
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Major station area with public camera viewpoints"
+    },
+    {
+      "name": "Uppsala Central Station",
+      "location": "Uppsala",
+      "coordinates": {
+        "latitude": 59.8586,
+        "longitude": 17.645
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Lund Central Station",
+      "location": "Lund",
+      "coordinates": {
+        "latitude": 55.7058,
+        "longitude": 13.1932
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Linköping Central Station",
+      "location": "Linköping",
+      "coordinates": {
+        "latitude": 58.416,
+        "longitude": 15.625
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Örebro Central Station",
+      "location": "Örebro",
+      "coordinates": {
+        "latitude": 59.2741,
+        "longitude": 15.2066
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Helsingborg Central Station",
+      "location": "Helsingborg",
+      "coordinates": {
+        "latitude": 56.0465,
+        "longitude": 12.6945
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport and ferry area"
+    },
+    {
+      "name": "Norrköping Central Station",
+      "location": "Norrköping",
+      "coordinates": {
+        "latitude": 58.596,
+        "longitude": 16.183
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Jönköping Central Station",
+      "location": "Jönköping",
+      "coordinates": {
+        "latitude": 57.7849,
+        "longitude": 14.1628
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Umeå Central Station",
+      "location": "Umeå",
+      "coordinates": {
+        "latitude": 63.8284,
+        "longitude": 20.2597
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Luleå Central Station",
+      "location": "Luleå",
+      "coordinates": {
+        "latitude": 65.5848,
+        "longitude": 22.1547
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Gävle Central Station",
+      "location": "Gävle",
+      "coordinates": {
+        "latitude": 60.6749,
+        "longitude": 17.1413
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Sundsvall Central Station",
+      "location": "Sundsvall",
+      "coordinates": {
+        "latitude": 62.3908,
+        "longitude": 17.3069
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Västerås Central Station",
+      "location": "Västerås",
+      "coordinates": {
+        "latitude": 59.6075,
+        "longitude": 16.5528
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Östersund Central Station",
+      "location": "Östersund",
+      "coordinates": {
+        "latitude": 63.1792,
+        "longitude": 14.6357
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Kiruna Central Station",
+      "location": "Kiruna",
+      "coordinates": {
+        "latitude": 67.8558,
+        "longitude": 20.2253
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Visby Harbour",
+      "location": "Visby",
+      "coordinates": {
+        "latitude": 57.6409,
+        "longitude": 18.296
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Karlskrona Naval Port",
+      "location": "Karlskrona",
+      "coordinates": {
+        "latitude": 56.1612,
+        "longitude": 15.5869
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Trelleborg Ferry Port",
+      "location": "Trelleborg",
+      "coordinates": {
+        "latitude": 55.3751,
+        "longitude": 13.1569
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public ferry port"
+    },
+    {
+      "name": "Ystad Ferry Terminal",
+      "location": "Ystad",
+      "coordinates": {
+        "latitude": 55.4295,
+        "longitude": 13.82
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public ferry terminal"
+    },
+    {
+      "name": "Åre Village",
+      "location": "Åre",
+      "coordinates": {
+        "latitude": 63.3984,
+        "longitude": 13.082
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public mountain resort area"
+    },
+    {
+      "name": "Sälen Lindvallen",
+      "location": "Sälen",
+      "coordinates": {
+        "latitude": 61.16,
+        "longitude": 13.2
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public ski resort area"
+    },
+    {
+      "name": "Falun Lugnet",
+      "location": "Falun",
+      "coordinates": {
+        "latitude": 60.62,
+        "longitude": 15.66
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public sports area"
+    },
+    {
+      "name": "Abisko Turiststation",
+      "location": "Abisko",
+      "coordinates": {
+        "latitude": 68.358,
+        "longitude": 18.783
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public mountain/tourism area"
+    },
+    {
+      "name": "Malmö Turning Torso",
+      "location": "Malmö",
+      "coordinates": {
+        "latitude": 55.6132,
+        "longitude": 12.9767
+      },
+      "type": "landmark",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public landmark area"
+    },
+    {
+      "name": "Gothenburg Liseberg",
+      "location": "Gothenburg",
+      "coordinates": {
+        "latitude": 57.695,
+        "longitude": 11.9925
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public attraction area"
+    },
+    {
+      "name": "Stockholm Slussen",
+      "location": "Stockholm",
+      "coordinates": {
+        "latitude": 59.3195,
+        "longitude": 18.072
+      },
+      "type": "traffic",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public traffic/urban area"
+    },
+    {
+      "name": "Uppsala Cathedral",
+      "location": "Uppsala",
+      "coordinates": {
+        "latitude": 59.8581,
+        "longitude": 17.6326
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic landmark"
+    },
+    {
+      "name": "Kalmar Castle",
+      "location": "Kalmar",
+      "coordinates": {
+        "latitude": 56.6586,
+        "longitude": 16.355
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic landmark"
+    },
+    {
+      "name": "Öresund Bridge Viewpoint",
+      "location": "Malmö",
+      "coordinates": {
+        "latitude": 55.5715,
+        "longitude": 12.8983
+      },
+      "type": "bridge",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public bridge viewpoint"
+    },
+    {
+      "name": "Halmstad Central Station",
+      "location": "Halmstad",
+      "coordinates": {
+        "latitude": 56.6745,
+        "longitude": 12.8568
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Karlstad Central Station",
+      "location": "Karlstad",
+      "coordinates": {
+        "latitude": 59.3793,
+        "longitude": 13.5036
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Skövde Central Station",
+      "location": "Skövde",
+      "coordinates": {
+        "latitude": 58.3912,
+        "longitude": 13.8451
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Borås Central Station",
+      "location": "Borås",
+      "coordinates": {
+        "latitude": 57.721,
+        "longitude": 12.9401
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Växjö Central Station",
+      "location": "Växjö",
+      "coordinates": {
+        "latitude": 56.8777,
+        "longitude": 14.8091
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Kristianstad Central Station",
+      "location": "Kristianstad",
+      "coordinates": {
+        "latitude": 56.0313,
+        "longitude": 14.1524
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Trollhättan Central Station",
+      "location": "Trollhättan",
+      "coordinates": {
+        "latitude": 58.2837,
+        "longitude": 12.2886
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Uddevalla Central Station",
+      "location": "Uddevalla",
+      "coordinates": {
+        "latitude": 58.3498,
+        "longitude": 11.9424
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Falsterbo Beach",
+      "location": "Skanör-Falsterbo",
+      "coordinates": {
+        "latitude": 55.397,
+        "longitude": 12.841
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public beach area"
+    },
+    {
+      "name": "Marstrand Harbour",
+      "location": "Marstrand",
+      "coordinates": {
+        "latitude": 57.886,
+        "longitude": 11.582
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Smögenbryggan",
+      "location": "Smögen",
+      "coordinates": {
+        "latitude": 58.355,
+        "longitude": 11.225
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public pier area"
+    },
+    {
+      "name": "Öland Bridge",
+      "location": "Kalmar",
+      "coordinates": {
+        "latitude": 56.674,
+        "longitude": 16.46
+      },
+      "type": "bridge",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public bridge area"
+    },
+    {
+      "name": "Höga Kusten Bridge",
+      "location": "Härnösand",
+      "coordinates": {
+        "latitude": 62.797,
+        "longitude": 17.938
+      },
+      "type": "bridge",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public bridge area"
+    },
+    {
+      "name": "Landvetter Airport",
+      "location": "Gothenburg Landvetter",
+      "coordinates": {
+        "latitude": 57.6688,
+        "longitude": 12.2925
+      },
+      "type": "airport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public airport area"
+    },
+    {
+      "name": "Skavsta Airport",
+      "location": "Nyköping",
+      "coordinates": {
+        "latitude": 58.7886,
+        "longitude": 16.9122
+      },
+      "type": "airport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public airport area"
+    },
+    {
+      "name": "Stortorget Malmö",
+      "location": "Malmö",
+      "coordinates": {
+        "latitude": 55.606,
+        "longitude": 13.0002
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Gustav Adolfs Torg",
+      "location": "Gothenburg",
+      "coordinates": {
+        "latitude": 57.7072,
+        "longitude": 11.967
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Sergels Torg",
+      "location": "Stockholm",
+      "coordinates": {
+        "latitude": 59.3326,
+        "longitude": 18.0649
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Stora Torget Uppsala",
+      "location": "Uppsala",
+      "coordinates": {
+        "latitude": 59.8586,
+        "longitude": 17.6389
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Riksgränsen Ski Resort",
+      "location": "Riksgränsen",
+      "coordinates": {
+        "latitude": 68.426,
+        "longitude": 18.125
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public ski resort area"
+    },
+    {
+      "name": "Funäsdalen",
+      "location": "Funäsdalen",
+      "coordinates": {
+        "latitude": 62.55,
+        "longitude": 12.55
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public mountain resort area"
+    },
+    {
+      "name": "Idre Fjäll",
+      "location": "Idre",
+      "coordinates": {
+        "latitude": 61.89,
+        "longitude": 12.83
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public ski resort area"
+    },
+    {
+      "name": "Vemdalen",
+      "location": "Vemdalen",
+      "coordinates": {
+        "latitude": 62.45,
+        "longitude": 13.86
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public ski resort area"
+    },
+    {
+      "name": "Tylösand Beach",
+      "location": "Halmstad",
+      "coordinates": {
+        "latitude": 56.648,
+        "longitude": 12.73
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public beach area"
+    },
+    {
+      "name": "Varberg Fortress",
+      "location": "Varberg",
+      "coordinates": {
+        "latitude": 57.106,
+        "longitude": 12.24
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic landmark"
+    },
+    {
+      "name": "Borgholm Castle",
+      "location": "Borgholm",
+      "coordinates": {
+        "latitude": 56.879,
+        "longitude": 16.644
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic landmark"
+    },
+    {
+      "name": "Ales Stenar",
+      "location": "Kåseberga",
+      "coordinates": {
+        "latitude": 55.3827,
+        "longitude": 14.0544
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic landmark"
+    },
+    {
+      "name": "Skara Sommarland Area",
+      "location": "Skara",
+      "coordinates": {
+        "latitude": 58.404,
+        "longitude": 13.441
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public attraction area"
+    },
+    {
+      "name": "Liseberg Harbour Gothenburg",
+      "location": "Gothenburg",
+      "coordinates": {
+        "latitude": 57.712,
+        "longitude": 11.965
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour/city area"
+    },
+    {
+      "name": "Norrköping Industrilandskapet",
+      "location": "Norrköping",
+      "coordinates": {
+        "latitude": 58.59,
+        "longitude": 16.18
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public urban area"
+    },
+    {
+      "name": "Örebro Castle",
+      "location": "Örebro",
+      "coordinates": {
+        "latitude": 59.2737,
+        "longitude": 15.215
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic landmark"
+    },
+    {
+      "name": "Gävle Goat Square",
+      "location": "Gävle",
+      "coordinates": {
+        "latitude": 60.6745,
+        "longitude": 17.146
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Sundsvall Stenstan",
+      "location": "Sundsvall",
+      "coordinates": {
+        "latitude": 62.3908,
+        "longitude": 17.3069
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Umeå Rådhustorget",
+      "location": "Umeå",
+      "coordinates": {
+        "latitude": 63.8258,
+        "longitude": 20.263
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Luleå Södra Hamn",
+      "location": "Luleå",
+      "coordinates": {
+        "latitude": 65.582,
+        "longitude": 22.145
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Helsingborg Kärnan",
+      "location": "Helsingborg",
+      "coordinates": {
+        "latitude": 56.048,
+        "longitude": 12.697
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic landmark"
+    },
+    {
+      "name": "Jönköping Pier",
+      "location": "Jönköping",
+      "coordinates": {
+        "latitude": 57.782,
+        "longitude": 14.17
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public lakeside area"
+    },
+    {
+      "name": "Motala Harbour",
+      "location": "Motala",
+      "coordinates": {
+        "latitude": 58.537,
+        "longitude": 15.037
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Strömstad Harbour",
+      "location": "Strömstad",
+      "coordinates": {
+        "latitude": 58.939,
+        "longitude": 11.171
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Haparanda Torget",
+      "location": "Haparanda",
+      "coordinates": {
+        "latitude": 65.8355,
+        "longitude": 24.1364
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square near border"
+    },
+    {
+      "name": "Boden Central Station",
+      "location": "Boden",
+      "coordinates": {
+        "latitude": 65.8251,
+        "longitude": 21.6887
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Piteå Hamn",
+      "location": "Piteå",
+      "coordinates": {
+        "latitude": 65.3172,
+        "longitude": 21.4794
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Skellefteå Centrum",
+      "location": "Skellefteå",
+      "coordinates": {
+        "latitude": 64.7507,
+        "longitude": 20.9528
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Lycksele Centrum",
+      "location": "Lycksele",
+      "coordinates": {
+        "latitude": 64.5954,
+        "longitude": 18.6735
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Ånge Station",
+      "location": "Ånge",
+      "coordinates": {
+        "latitude": 62.5247,
+        "longitude": 15.659
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Hudiksvall Hamn",
+      "location": "Hudiksvall",
+      "coordinates": {
+        "latitude": 61.7274,
+        "longitude": 17.1056
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Söderhamn Centrum",
+      "location": "Söderhamn",
+      "coordinates": {
+        "latitude": 61.3037,
+        "longitude": 17.0592
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Borlänge Central Station",
+      "location": "Borlänge",
+      "coordinates": {
+        "latitude": 60.4858,
+        "longitude": 15.4371
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Mora Station",
+      "location": "Mora",
+      "coordinates": {
+        "latitude": 61.007,
+        "longitude": 14.5432
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Leksand Centrum",
+      "location": "Leksand",
+      "coordinates": {
+        "latitude": 60.7303,
+        "longitude": 14.9999
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Karlskoga Centrum",
+      "location": "Karlskoga",
+      "coordinates": {
+        "latitude": 59.3267,
+        "longitude": 14.5239
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Arvika Torget",
+      "location": "Arvika",
+      "coordinates": {
+        "latitude": 59.6549,
+        "longitude": 12.5852
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Lidköping Rådhustorget",
+      "location": "Lidköping",
+      "coordinates": {
+        "latitude": 58.505,
+        "longitude": 13.1577
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Falköping Central Station",
+      "location": "Falköping",
+      "coordinates": {
+        "latitude": 58.1735,
+        "longitude": 13.5507
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Alingsås Station",
+      "location": "Alingsås",
+      "coordinates": {
+        "latitude": 57.9303,
+        "longitude": 12.5335
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Kungälv Torg",
+      "location": "Kungälv",
+      "coordinates": {
+        "latitude": 57.8709,
+        "longitude": 11.9805
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Ljungby Centrum",
+      "location": "Ljungby",
+      "coordinates": {
+        "latitude": 56.8332,
+        "longitude": 13.9408
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Nässjö Central Station",
+      "location": "Nässjö",
+      "coordinates": {
+        "latitude": 57.6531,
+        "longitude": 14.6967
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Värnamo Central Station",
+      "location": "Värnamo",
+      "coordinates": {
+        "latitude": 57.186,
+        "longitude": 14.04
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Vislanda Station",
+      "location": "Vislanda",
+      "coordinates": {
+        "latitude": 56.787,
+        "longitude": 14.45
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Oskarshamn Hamn",
+      "location": "Oskarshamn",
+      "coordinates": {
+        "latitude": 57.2645,
+        "longitude": 16.4484
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Västervik Hamn",
+      "location": "Västervik",
+      "coordinates": {
+        "latitude": 57.7584,
+        "longitude": 16.637
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Nyköping Hamn",
+      "location": "Nyköping",
+      "coordinates": {
+        "latitude": 58.753,
+        "longitude": 17.0086
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Eskilstuna Rådhustorget",
+      "location": "Eskilstuna",
+      "coordinates": {
+        "latitude": 59.3666,
+        "longitude": 16.5077
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Enköping Centrum",
+      "location": "Enköping",
+      "coordinates": {
+        "latitude": 59.6355,
+        "longitude": 17.0779
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Sandviken Centrum",
+      "location": "Sandviken",
+      "coordinates": {
+        "latitude": 60.6167,
+        "longitude": 16.7667
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Avesta Centrum",
+      "location": "Avesta",
+      "coordinates": {
+        "latitude": 60.1454,
+        "longitude": 16.1679
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Ängelholm Strand",
+      "location": "Ängelholm",
+      "coordinates": {
+        "latitude": 56.2428,
+        "longitude": 12.8622
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public beach area"
+    },
+    {
+      "name": "Simrishamn Hamn",
+      "location": "Simrishamn",
+      "coordinates": {
+        "latitude": 55.5565,
+        "longitude": 14.3504
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Kiruna Stadshustorget",
+      "location": "Kiruna",
+      "coordinates": {
+        "latitude": 67.8557,
+        "longitude": 20.2251
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Gällivare Centrum",
+      "location": "Gällivare",
+      "coordinates": {
+        "latitude": 67.1339,
+        "longitude": 20.6528
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Jokkmokk Torg",
+      "location": "Jokkmokk",
+      "coordinates": {
+        "latitude": 66.6067,
+        "longitude": 19.8232
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Arvidsjaur Centrum",
+      "location": "Arvidsjaur",
+      "coordinates": {
+        "latitude": 65.5903,
+        "longitude": 19.1668
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Storuman Station",
+      "location": "Storuman",
+      "coordinates": {
+        "latitude": 65.0959,
+        "longitude": 17.1173
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Vilhelmina Centrum",
+      "location": "Vilhelmina",
+      "coordinates": {
+        "latitude": 64.6268,
+        "longitude": 16.6559
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Kramfors Centrum",
+      "location": "Kramfors",
+      "coordinates": {
+        "latitude": 62.9316,
+        "longitude": 17.7765
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Sollefteå Centrum",
+      "location": "Sollefteå",
+      "coordinates": {
+        "latitude": 63.1679,
+        "longitude": 17.2681
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Härnösand Stora Torget",
+      "location": "Härnösand",
+      "coordinates": {
+        "latitude": 62.6323,
+        "longitude": 17.9379
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Örnsköldsvik Hamn",
+      "location": "Örnsköldsvik",
+      "coordinates": {
+        "latitude": 63.2909,
+        "longitude": 18.7153
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Bollnäs Torg",
+      "location": "Bollnäs",
+      "coordinates": {
+        "latitude": 61.3482,
+        "longitude": 16.3946
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Ludvika Centrum",
+      "location": "Ludvika",
+      "coordinates": {
+        "latitude": 60.1496,
+        "longitude": 15.1878
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Hedemora Torg",
+      "location": "Hedemora",
+      "coordinates": {
+        "latitude": 60.2797,
+        "longitude": 15.9885
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Fagersta Centrum",
+      "location": "Fagersta",
+      "coordinates": {
+        "latitude": 60.0042,
+        "longitude": 15.7932
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Köping Torg",
+      "location": "Köping",
+      "coordinates": {
+        "latitude": 59.514,
+        "longitude": 15.9925
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Sala Torg",
+      "location": "Sala",
+      "coordinates": {
+        "latitude": 59.9199,
+        "longitude": 16.6066
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Arboga Torg",
+      "location": "Arboga",
+      "coordinates": {
+        "latitude": 59.3939,
+        "longitude": 15.8388
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Strängnäs Hamn",
+      "location": "Strängnäs",
+      "coordinates": {
+        "latitude": 59.3774,
+        "longitude": 17.0312
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Katrineholm Torg",
+      "location": "Katrineholm",
+      "coordinates": {
+        "latitude": 58.9959,
+        "longitude": 16.2072
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Nynäshamn Hamn",
+      "location": "Nynäshamn",
+      "coordinates": {
+        "latitude": 58.9034,
+        "longitude": 17.9479
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour/ferry area"
+    },
+    {
+      "name": "Vaxholm Hamn",
+      "location": "Vaxholm",
+      "coordinates": {
+        "latitude": 59.4022,
+        "longitude": 18.3532
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Norrtälje Hamn",
+      "location": "Norrtälje",
+      "coordinates": {
+        "latitude": 59.7579,
+        "longitude": 18.7049
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Sigtuna Stora Torget",
+      "location": "Sigtuna",
+      "coordinates": {
+        "latitude": 59.6173,
+        "longitude": 17.7234
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Märsta Centrum",
+      "location": "Märsta",
+      "coordinates": {
+        "latitude": 59.6216,
+        "longitude": 17.8548
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Tumba Centrum",
+      "location": "Tumba",
+      "coordinates": {
+        "latitude": 59.1986,
+        "longitude": 17.8332
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Södertälje Centrum",
+      "location": "Södertälje",
+      "coordinates": {
+        "latitude": 59.1955,
+        "longitude": 17.6253
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Landskrona Citadellet",
+      "location": "Landskrona",
+      "coordinates": {
+        "latitude": 55.8682,
+        "longitude": 12.828
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic landmark"
+    },
+    {
+      "name": "Ronneby Brunnspark",
+      "location": "Ronneby",
+      "coordinates": {
+        "latitude": 56.2104,
+        "longitude": 15.276
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park area"
+    },
+    {
+      "name": "Sölvesborg Hamn",
+      "location": "Sölvesborg",
+      "coordinates": {
+        "latitude": 56.0521,
+        "longitude": 14.5753
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Hässleholm Central Station",
+      "location": "Hässleholm",
+      "coordinates": {
+        "latitude": 56.159,
+        "longitude": 13.7664
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Eslöv Torg",
+      "location": "Eslöv",
+      "coordinates": {
+        "latitude": 55.8393,
+        "longitude": 13.3039
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Staffanstorp Centrum",
+      "location": "Staffanstorp",
+      "coordinates": {
+        "latitude": 55.6428,
+        "longitude": 13.2064
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Höganäs Hamn",
+      "location": "Höganäs",
+      "coordinates": {
+        "latitude": 56.1997,
+        "longitude": 12.5579
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Båstad Hamn",
+      "location": "Båstad",
+      "coordinates": {
+        "latitude": 56.4269,
+        "longitude": 12.8534
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Mölle Hamn",
+      "location": "Mölle",
+      "coordinates": {
+        "latitude": 56.2833,
+        "longitude": 12.5
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Ystad Stortorget",
+      "location": "Ystad",
+      "coordinates": {
+        "latitude": 55.4297,
+        "longitude": 13.82
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Trelleborg Stortorget",
+      "location": "Trelleborg",
+      "coordinates": {
+        "latitude": 55.3751,
+        "longitude": 13.1569
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Falkenberg Strand",
+      "location": "Falkenberg",
+      "coordinates": {
+        "latitude": 56.9055,
+        "longitude": 12.4912
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public beach area"
+    },
+    {
+      "name": "Kungsbacka Torg",
+      "location": "Kungsbacka",
+      "coordinates": {
+        "latitude": 57.4872,
+        "longitude": 12.0761
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Mölndal Centrum",
+      "location": "Mölndal",
+      "coordinates": {
+        "latitude": 57.6554,
+        "longitude": 12.0138
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Skellefteå Kraft Arena",
+      "location": "Skellefteå",
+      "coordinates": {
+        "latitude": 64.7507,
+        "longitude": 20.9528
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public arena area"
+    },
+    {
+      "name": "Umeå Älven",
+      "location": "Umeå",
+      "coordinates": {
+        "latitude": 63.8258,
+        "longitude": 20.263
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public riverside area"
+    },
+    {
+      "name": "Östersund Stortorget",
+      "location": "Östersund",
+      "coordinates": {
+        "latitude": 63.1792,
+        "longitude": 14.6357
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Sundsvall Hamn",
+      "location": "Sundsvall",
+      "coordinates": {
+        "latitude": 62.3908,
+        "longitude": 17.3069
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Gävle Hamn",
+      "location": "Gävle",
+      "coordinates": {
+        "latitude": 60.6749,
+        "longitude": 17.1413
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Falun Stora Torget",
+      "location": "Falun",
+      "coordinates": {
+        "latitude": 60.6065,
+        "longitude": 15.6355
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Västerås Stortorget",
+      "location": "Västerås",
+      "coordinates": {
+        "latitude": 59.6099,
+        "longitude": 16.5448
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Örebro Stortorget",
+      "location": "Örebro",
+      "coordinates": {
+        "latitude": 59.2741,
+        "longitude": 15.2066
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Karlstad Stora Torget",
+      "location": "Karlstad",
+      "coordinates": {
+        "latitude": 59.3793,
+        "longitude": 13.5036
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Linköping Stora Torget",
+      "location": "Linköping",
+      "coordinates": {
+        "latitude": 58.4109,
+        "longitude": 15.6216
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Norrköping Tyska Torget",
+      "location": "Norrköping",
+      "coordinates": {
+        "latitude": 58.5942,
+        "longitude": 16.1826
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Jönköping Hovrättstorget",
+      "location": "Jönköping",
+      "coordinates": {
+        "latitude": 57.7826,
+        "longitude": 14.1618
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Kalmar Stortorget",
+      "location": "Kalmar",
+      "coordinates": {
+        "latitude": 56.6634,
+        "longitude": 16.3568
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Halmstad Stora Torg",
+      "location": "Halmstad",
+      "coordinates": {
+        "latitude": 56.6745,
+        "longitude": 12.8568
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Borås Stora Torget",
+      "location": "Borås",
+      "coordinates": {
+        "latitude": 57.721,
+        "longitude": 12.9401
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Trollhättan Drottningtorget",
+      "location": "Trollhättan",
+      "coordinates": {
+        "latitude": 58.2837,
+        "longitude": 12.2886
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Uddevalla Kungstorget",
+      "location": "Uddevalla",
+      "coordinates": {
+        "latitude": 58.3498,
+        "longitude": 11.9424
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Kristianstad Stora Torg",
+      "location": "Kristianstad",
+      "coordinates": {
+        "latitude": 56.0313,
+        "longitude": 14.1524
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Lund Stortorget",
+      "location": "Lund",
+      "coordinates": {
+        "latitude": 55.7029,
+        "longitude": 13.1929
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Helsingborg Stortorget",
+      "location": "Helsingborg",
+      "coordinates": {
+        "latitude": 56.0465,
+        "longitude": 12.6945
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Skövde Hertig Johans Torg",
+      "location": "Skövde",
+      "coordinates": {
+        "latitude": 58.3912,
+        "longitude": 13.8451
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Varberg Torg",
+      "location": "Varberg",
+      "coordinates": {
+        "latitude": 57.1056,
+        "longitude": 12.2508
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Gotland Visby Ringmur",
+      "location": "Visby",
+      "coordinates": {
+        "latitude": 57.6348,
+        "longitude": 18.2948
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic landmark"
+    },
+    {
+      "name": "Stockholm Gamla Stan",
+      "location": "Stockholm",
+      "coordinates": {
+        "latitude": 59.3251,
+        "longitude": 18.0711
+      },
+      "type": "historic_district",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic district"
+    },
+    {
+      "name": "Gothenburg Avenyn",
+      "location": "Gothenburg",
+      "coordinates": {
+        "latitude": 57.7,
+        "longitude": 11.9746
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public boulevard area"
+    },
+    {
+      "name": "Malmö Ribersborg",
+      "location": "Malmö",
+      "coordinates": {
+        "latitude": 55.604,
+        "longitude": 12.965
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public beach area"
+    },
+    {
+      "name": "Uppsala Fyrisån",
+      "location": "Uppsala",
+      "coordinates": {
+        "latitude": 59.8586,
+        "longitude": 17.6389
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public riverside area"
+    },
+    {
+      "name": "Luleå Gammelstad",
+      "location": "Luleå",
+      "coordinates": {
+        "latitude": 65.6458,
+        "longitude": 22.0292
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic site"
+    },
+    {
+      "name": "Karlskrona Stortorget",
+      "location": "Karlskrona",
+      "coordinates": {
+        "latitude": 56.1612,
+        "longitude": 15.5869
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Nyköping Stora Torget",
+      "location": "Nyköping",
+      "coordinates": {
+        "latitude": 58.753,
+        "longitude": 17.0086
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Trelleborg Hamn",
+      "location": "Trelleborg",
+      "coordinates": {
+        "latitude": 55.3751,
+        "longitude": 13.1569
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public ferry harbour"
+    },
+    {
+      "name": "Landskrona Hamn",
+      "location": "Landskrona",
+      "coordinates": {
+        "latitude": 55.8708,
+        "longitude": 12.8302
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Helsingborg Hamn",
+      "location": "Helsingborg",
+      "coordinates": {
+        "latitude": 56.0465,
+        "longitude": 12.6945
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Halmstad Hamn",
+      "location": "Halmstad",
+      "coordinates": {
+        "latitude": 56.6745,
+        "longitude": 12.8568
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Varberg Hamn",
+      "location": "Varberg",
+      "coordinates": {
+        "latitude": 57.1056,
+        "longitude": 12.2508
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Falkenberg Hamn",
+      "location": "Falkenberg",
+      "coordinates": {
+        "latitude": 56.9055,
+        "longitude": 12.4912
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Lysekil Hamn",
+      "location": "Lysekil",
+      "coordinates": {
+        "latitude": 58.2743,
+        "longitude": 11.4358
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Skärhamn",
+      "location": "Tjörn",
+      "coordinates": {
+        "latitude": 57.9866,
+        "longitude": 11.5574
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Grebbestad Hamn",
+      "location": "Grebbestad",
+      "coordinates": {
+        "latitude": 58.7025,
+        "longitude": 11.2542
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Kalmar Hamn",
+      "location": "Kalmar",
+      "coordinates": {
+        "latitude": 56.6634,
+        "longitude": 16.3568
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Visby Almedalen",
+      "location": "Visby",
+      "coordinates": {
+        "latitude": 57.6409,
+        "longitude": 18.296
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park area"
+    },
+    {
+      "name": "Borgholm Hamn",
+      "location": "Borgholm",
+      "coordinates": {
+        "latitude": 56.879,
+        "longitude": 16.644
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Oskarshamn Torget",
+      "location": "Oskarshamn",
+      "coordinates": {
+        "latitude": 57.2645,
+        "longitude": 16.4484
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Vimmerby Torget",
+      "location": "Vimmerby",
+      "coordinates": {
+        "latitude": 57.6659,
+        "longitude": 15.8552
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Eksjö Gamla Stan",
+      "location": "Eksjö",
+      "coordinates": {
+        "latitude": 57.6664,
+        "longitude": 14.972
+      },
+      "type": "historic_district",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic district"
+    },
+    {
+      "name": "Gränna Hamn",
+      "location": "Gränna",
+      "coordinates": {
+        "latitude": 58.023,
+        "longitude": 14.4676
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Vadstena Slott",
+      "location": "Vadstena",
+      "coordinates": {
+        "latitude": 58.4486,
+        "longitude": 14.8897
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic landmark"
+    },
+    {
+      "name": "Mariestad Torg",
+      "location": "Mariestad",
+      "coordinates": {
+        "latitude": 58.7097,
+        "longitude": 13.823
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Kristinehamn Torg",
+      "location": "Kristinehamn",
+      "coordinates": {
+        "latitude": 59.3098,
+        "longitude": 14.1081
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Filipstad Torg",
+      "location": "Filipstad",
+      "coordinates": {
+        "latitude": 59.7124,
+        "longitude": 14.1683
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Sunne Torg",
+      "location": "Sunne",
+      "coordinates": {
+        "latitude": 59.8376,
+        "longitude": 13.143
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Torsby Torg",
+      "location": "Torsby",
+      "coordinates": {
+        "latitude": 60.1353,
+        "longitude": 13.0082
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Malung Centrum",
+      "location": "Malung",
+      "coordinates": {
+        "latitude": 60.6833,
+        "longitude": 13.7154
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Rättvik Långbryggan",
+      "location": "Rättvik",
+      "coordinates": {
+        "latitude": 60.8863,
+        "longitude": 15.1179
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public pier area"
+    },
+    {
+      "name": "Tällberg",
+      "location": "Tällberg",
+      "coordinates": {
+        "latitude": 60.8167,
+        "longitude": 15.0
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public tourism area"
+    },
+    {
+      "name": "Sälen Högfjället",
+      "location": "Sälen",
+      "coordinates": {
+        "latitude": 61.1583,
+        "longitude": 13.1267
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public ski resort area"
+    },
+    {
+      "name": "Røros-området (svensk gräns)",
+      "location": "Funäsdalen",
+      "coordinates": {
+        "latitude": 62.55,
+        "longitude": 12.55
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public mountain area"
+    },
+    {
+      "name": "Östersund Jamtli",
+      "location": "Östersund",
+      "coordinates": {
+        "latitude": 63.187,
+        "longitude": 14.636
+      },
+      "type": "museum",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public museum area"
+    },
+    {
+      "name": "Hudiksvall Storgatan",
+      "location": "Hudiksvall",
+      "coordinates": {
+        "latitude": 61.7274,
+        "longitude": 17.1056
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Luleå Storgatan",
+      "location": "Luleå",
+      "coordinates": {
+        "latitude": 65.5848,
+        "longitude": 22.1547
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public city area"
+    },
+    {
+      "name": "Stockholm Sergelstorg",
+      "location": "Stockholm",
+      "coordinates": {
+        "latitude": 59.3326,
+        "longitude": 18.0649
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Stockholm Kungsträdgården",
+      "location": "Stockholm",
+      "coordinates": {
+        "latitude": 59.3308,
+        "longitude": 18.0717
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Göteborg Brunnsparken",
+      "location": "Gothenburg",
+      "coordinates": {
+        "latitude": 57.7069,
+        "longitude": 11.9672
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Göteborg Hisingen",
+      "location": "Gothenburg",
+      "coordinates": {
+        "latitude": 57.72,
+        "longitude": 11.94
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public area"
+    },
+    {
+      "name": "Malmö Triangeln",
+      "location": "Malmö",
+      "coordinates": {
+        "latitude": 55.5959,
+        "longitude": 13.0015
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Malmö Västra Hamnen",
+      "location": "Malmö",
+      "coordinates": {
+        "latitude": 55.6132,
+        "longitude": 12.9767
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Uppsala Stora Torget",
+      "location": "Uppsala",
+      "coordinates": {
+        "latitude": 59.8586,
+        "longitude": 17.6389
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Linköping Trädgårdstorget",
+      "location": "Linköping",
+      "coordinates": {
+        "latitude": 58.4108,
+        "longitude": 15.6214
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Örebro Våghustorget",
+      "location": "Örebro",
+      "coordinates": {
+        "latitude": 59.2741,
+        "longitude": 15.212
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Västerås Fiskartorget",
+      "location": "Västerås",
+      "coordinates": {
+        "latitude": 59.6086,
+        "longitude": 16.5464
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Gävle Rådhustorget",
+      "location": "Gävle",
+      "coordinates": {
+        "latitude": 60.6749,
+        "longitude": 17.1413
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Sundsvall Stora Torget",
+      "location": "Sundsvall",
+      "coordinates": {
+        "latitude": 62.3908,
+        "longitude": 17.3069
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Umeå Renmarkstorget",
+      "location": "Umeå",
+      "coordinates": {
+        "latitude": 63.8258,
+        "longitude": 20.263
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Luleå Stortorget",
+      "location": "Luleå",
+      "coordinates": {
+        "latitude": 65.5848,
+        "longitude": 22.1547
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Karlstad Tingvalla",
+      "location": "Karlstad",
+      "coordinates": {
+        "latitude": 59.386,
+        "longitude": 13.5
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public area"
+    },
+    {
+      "name": "Halmstad Nissan",
+      "location": "Halmstad",
+      "coordinates": {
+        "latitude": 56.673,
+        "longitude": 12.857
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public riverside area"
+    },
+    {
+      "name": "Kalmar Larmtorget",
+      "location": "Kalmar",
+      "coordinates": {
+        "latitude": 56.664,
+        "longitude": 16.366
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Norrköping Torg",
+      "location": "Norrköping",
+      "coordinates": {
+        "latitude": 58.5877,
+        "longitude": 16.1924
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Jönköping Juneporten",
+      "location": "Jönköping",
+      "coordinates": {
+        "latitude": 57.7828,
+        "longitude": 14.1618
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Helsingborg Sundstorget",
+      "location": "Helsingborg",
+      "coordinates": {
+        "latitude": 56.0467,
+        "longitude": 12.694
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Lund Bantorget",
+      "location": "Lund",
+      "coordinates": {
+        "latitude": 55.7047,
+        "longitude": 13.191
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Borås Stadsparken",
+      "location": "Borås",
+      "coordinates": {
+        "latitude": 57.721,
+        "longitude": 12.9401
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Eskilstuna Fristadstorget",
+      "location": "Eskilstuna",
+      "coordinates": {
+        "latitude": 59.3713,
+        "longitude": 16.5091
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Södertälje Marenplan",
+      "location": "Södertälje",
+      "coordinates": {
+        "latitude": 59.1972,
+        "longitude": 17.6258
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Täby Centrum",
+      "location": "Täby",
+      "coordinates": {
+        "latitude": 59.4439,
+        "longitude": 18.0687
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public area"
+    },
+    {
+      "name": "Nacka Forum",
+      "location": "Nacka",
+      "coordinates": {
+        "latitude": 59.31,
+        "longitude": 18.163
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public area"
+    },
+    {
+      "name": "Kista Torg",
+      "location": "Stockholm",
+      "coordinates": {
+        "latitude": 59.4022,
+        "longitude": 17.9448
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Farsta Centrum",
+      "location": "Stockholm",
+      "coordinates": {
+        "latitude": 59.2442,
+        "longitude": 18.0908
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public area"
+    },
+    {
+      "name": "Skärholmen Centrum",
+      "location": "Stockholm",
+      "coordinates": {
+        "latitude": 59.2753,
+        "longitude": 17.9072
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public area"
+    },
+    {
+      "name": "Haninge Centrum",
+      "location": "Handen",
+      "coordinates": {
+        "latitude": 59.1678,
+        "longitude": 18.1448
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public area"
+    },
+    {
+      "name": "Sollentuna Centrum",
+      "location": "Sollentuna",
+      "coordinates": {
+        "latitude": 59.428,
+        "longitude": 17.9509
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public area"
+    },
+    {
+      "name": "Upplands Väsby Centrum",
+      "location": "Upplands Väsby",
+      "coordinates": {
+        "latitude": 59.5184,
+        "longitude": 17.9113
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public area"
+    },
+    {
+      "name": "Bromma Flygplatsområde",
+      "location": "Stockholm",
+      "coordinates": {
+        "latitude": 59.3554,
+        "longitude": 17.9416
+      },
+      "type": "airport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public airport area"
+    },
+    {
+      "name": "Visby Flygplats",
+      "location": "Visby",
+      "coordinates": {
+        "latitude": 57.6628,
+        "longitude": 18.3462
+      },
+      "type": "airport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public airport area"
+    },
+    {
+      "name": "Malmö Airport Sturup",
+      "location": "Malmö",
+      "coordinates": {
+        "latitude": 55.5363,
+        "longitude": 13.3762
+      },
+      "type": "airport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public airport area"
+    },
+    {
+      "name": "Umeå Airport",
+      "location": "Umeå",
+      "coordinates": {
+        "latitude": 63.7918,
+        "longitude": 20.2828
+      },
+      "type": "airport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public airport area"
+    },
+    {
+      "name": "Luleå Airport",
+      "location": "Luleå",
+      "coordinates": {
+        "latitude": 65.5438,
+        "longitude": 22.122
+      },
+      "type": "airport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public airport area"
+    },
+    {
+      "name": "Kiruna Airport",
+      "location": "Kiruna",
+      "coordinates": {
+        "latitude": 67.822,
+        "longitude": 20.3368
+      },
+      "type": "airport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public airport area"
+    },
+    {
+      "name": "Östersund Airport",
+      "location": "Åre Östersund",
+      "coordinates": {
+        "latitude": 63.1944,
+        "longitude": 14.5003
+      },
+      "type": "airport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public airport area"
+    },
+    {
+      "name": "Göteborg Eriksberg",
+      "location": "Gothenburg",
+      "coordinates": {
+        "latitude": 57.7,
+        "longitude": 11.912
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour area"
+    },
+    {
+      "name": "Göteborg Slottsskogen",
+      "location": "Gothenburg",
+      "coordinates": {
+        "latitude": 57.684,
+        "longitude": 11.942
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Malmö Folkets Park",
+      "location": "Malmö",
+      "coordinates": {
+        "latitude": 55.593,
+        "longitude": 13.013
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Malmö Slott",
+      "location": "Malmö",
+      "coordinates": {
+        "latitude": 55.6047,
+        "longitude": 12.9875
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic landmark"
+    },
+    {
+      "name": "Uppsala Slott",
+      "location": "Uppsala",
+      "coordinates": {
+        "latitude": 59.8534,
+        "longitude": 17.6351
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic landmark"
+    },
+    {
+      "name": "Lund Domkyrka",
+      "location": "Lund",
+      "coordinates": {
+        "latitude": 55.7041,
+        "longitude": 13.1932
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic landmark"
+    },
+    {
+      "name": "Helsingborg Dunkers Kulturhus",
+      "location": "Helsingborg",
+      "coordinates": {
+        "latitude": 56.0479,
+        "longitude": 12.6894
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public cultural area"
+    },
+    {
+      "name": "Växjö Teleborgs Slott",
+      "location": "Växjö",
+      "coordinates": {
+        "latitude": 56.846,
+        "longitude": 14.819
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic landmark"
+    },
+    {
+      "name": "Jönköping Kulturhuset Spira",
+      "location": "Jönköping",
+      "coordinates": {
+        "latitude": 57.7815,
+        "longitude": 14.1703
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public cultural area"
+    },
+    {
+      "name": "Örebro Wadköping",
+      "location": "Örebro",
+      "coordinates": {
+        "latitude": 59.2723,
+        "longitude": 15.2306
+      },
+      "type": "historic_district",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic district"
+    },
+    {
+      "name": "Karlstad Sandgrund",
+      "location": "Karlstad",
+      "coordinates": {
+        "latitude": 59.3804,
+        "longitude": 13.5004
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public cultural area"
+    },
+    {
+      "name": "Linköping Flygvapenmuseum",
+      "location": "Linköping",
+      "coordinates": {
+        "latitude": 58.4089,
+        "longitude": 15.5234
+      },
+      "type": "museum",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public museum area"
+    },
+    {
+      "name": "Norrköping Arbetets Museum",
+      "location": "Norrköping",
+      "coordinates": {
+        "latitude": 58.5894,
+        "longitude": 16.1798
+      },
+      "type": "museum",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public museum area"
+    },
+    {
+      "name": "Gävle Järnvägsmuseet",
+      "location": "Gävle",
+      "coordinates": {
+        "latitude": 60.6619,
+        "longitude": 17.1686
+      },
+      "type": "museum",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public museum area"
+    },
+    {
+      "name": "Sundsvall Kulturmagasinet",
+      "location": "Sundsvall",
+      "coordinates": {
+        "latitude": 62.3917,
+        "longitude": 17.3075
+      },
+      "type": "museum",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public museum area"
+    },
+    {
+      "name": "Umeå Bildmuseet",
+      "location": "Umeå",
+      "coordinates": {
+        "latitude": 63.8203,
+        "longitude": 20.276
+      },
+      "type": "museum",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public museum area"
+    },
+    {
+      "name": "Luleå Teknikens Hus",
+      "location": "Piteå",
+      "coordinates": {
+        "latitude": 65.585,
+        "longitude": 22.15
+      },
+      "type": "museum",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public science area"
+    },
+    {
+      "name": "Visby Gotlands Museum",
+      "location": "Visby",
+      "coordinates": {
+        "latitude": 57.639,
+        "longitude": 18.292
+      },
+      "type": "museum",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public museum area"
+    },
+    {
+      "name": "Kalmar Läns Museum",
+      "location": "Kalmar",
+      "coordinates": {
+        "latitude": 56.662,
+        "longitude": 16.364
+      },
+      "type": "museum",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public museum area"
+    },
+    {
+      "name": "Västerås Vallby Friluftsmuseum",
+      "location": "Västerås",
+      "coordinates": {
+        "latitude": 59.618,
+        "longitude": 16.521
+      },
+      "type": "museum",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public museum area"
+    },
+    {
+      "name": "Borås Textilmuseet",
+      "location": "Borås",
+      "coordinates": {
+        "latitude": 57.7214,
+        "longitude": 12.9387
+      },
+      "type": "museum",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public museum area"
+    },
+    {
+      "name": "Halmstad Hallands Konstmuseum",
+      "location": "Halmstad",
+      "coordinates": {
+        "latitude": 56.676,
+        "longitude": 12.853
+      },
+      "type": "museum",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public museum area"
+    },
+    {
+      "name": "Kristianstad Naturum Vattenriket",
+      "location": "Kristianstad",
+      "coordinates": {
+        "latitude": 56.023,
+        "longitude": 14.156
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public nature center"
+    },
+    {
+      "name": "Skövde Kulturhus",
+      "location": "Skövde",
+      "coordinates": {
+        "latitude": 58.3894,
+        "longitude": 13.8456
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public cultural area"
+    },
+    {
+      "name": "Trollhättan Innovatum",
+      "location": "Trollhättan",
+      "coordinates": {
+        "latitude": 58.2837,
+        "longitude": 12.2788
+      },
+      "type": "museum",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public museum area"
+    },
+    {
+      "name": "Uddevalla Bohusläns Museum",
+      "location": "Uddevalla",
+      "coordinates": {
+        "latitude": 58.349,
+        "longitude": 11.935
+      },
+      "type": "museum",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public museum area"
+    },
+    {
+      "name": "Falun Gruva",
+      "location": "Falun",
+      "coordinates": {
+        "latitude": 60.5986,
+        "longitude": 15.6122
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic site"
+    },
+    {
+      "name": "Karlskrona Marinmuseum",
+      "location": "Karlskrona",
+      "coordinates": {
+        "latitude": 56.16,
+        "longitude": 15.594
+      },
+      "type": "museum",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public museum area"
+    },
+    {
+      "name": "Nyköping Nyköpingshus",
+      "location": "Nyköping",
+      "coordinates": {
+        "latitude": 58.748,
+        "longitude": 17.011
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic landmark"
+    },
+    {
+      "name": "Eskilstuna Parken Zoo Område",
+      "location": "Eskilstuna",
+      "coordinates": {
+        "latitude": 59.371,
+        "longitude": 16.483
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public tourism area"
+    },
+    {
+      "name": "Arlanda Terminal 5",
+      "location": "Stockholm Arlanda",
+      "coordinates": {
+        "latitude": 59.6519,
+        "longitude": 17.9313
+      },
+      "type": "airport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public airport area"
+    },
+    {
+      "name": "Landvetter Terminal",
+      "location": "Gothenburg",
+      "coordinates": {
+        "latitude": 57.6685,
+        "longitude": 12.2956
+      },
+      "type": "airport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public airport area"
+    },
+    {
+      "name": "Skavsta Terminal",
+      "location": "Nyköping",
+      "coordinates": {
+        "latitude": 58.7886,
+        "longitude": 16.9122
+      },
+      "type": "airport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public airport area"
+    },
+    {
+      "name": "Bromma Terminal",
+      "location": "Stockholm",
+      "coordinates": {
+        "latitude": 59.3544,
+        "longitude": 17.9397
+      },
+      "type": "airport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public airport area"
+    },
+    {
+      "name": "Ronneby Airport",
+      "location": "Ronneby",
+      "coordinates": {
+        "latitude": 56.2667,
+        "longitude": 15.265
+      },
+      "type": "airport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public airport area"
+    },
+    {
+      "name": "Sundsvall-Timrå Airport",
+      "location": "Timrå",
+      "coordinates": {
+        "latitude": 62.5281,
+        "longitude": 17.4439
+      },
+      "type": "airport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public airport area"
+    },
+    {
+      "name": "Ängelholm-Helsingborg Airport",
+      "location": "Ängelholm",
+      "coordinates": {
+        "latitude": 56.2961,
+        "longitude": 12.8471
+      },
+      "type": "airport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public airport area"
+    },
+    {
+      "name": "Växjö Småland Airport",
+      "location": "Växjö",
+      "coordinates": {
+        "latitude": 56.9291,
+        "longitude": 14.728
+      },
+      "type": "airport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public airport area"
+    },
+    {
+      "name": "Kalmar Airport",
+      "location": "Kalmar",
+      "coordinates": {
+        "latitude": 56.6855,
+        "longitude": 16.2876
+      },
+      "type": "airport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public airport area"
+    },
+    {
+      "name": "Linköping City Airport",
+      "location": "Linköping",
+      "coordinates": {
+        "latitude": 58.4062,
+        "longitude": 15.6805
+      },
+      "type": "airport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public airport area"
+    },
+    {
+      "name": "Örebro Airport",
+      "location": "Örebro",
+      "coordinates": {
+        "latitude": 59.2237,
+        "longitude": 15.038
+      },
+      "type": "airport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public airport area"
+    },
+    {
+      "name": "Karlstad Airport",
+      "location": "Karlstad",
+      "coordinates": {
+        "latitude": 59.4447,
+        "longitude": 13.3374
+      },
+      "type": "airport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public airport area"
+    },
+    {
+      "name": "Jönköping Airport",
+      "location": "Jönköping",
+      "coordinates": {
+        "latitude": 57.7576,
+        "longitude": 14.0687
+      },
+      "type": "airport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public airport area"
+    },
+    {
+      "name": "Norrköping Airport",
+      "location": "Norrköping",
+      "coordinates": {
+        "latitude": 58.5863,
+        "longitude": 16.2506
+      },
+      "type": "airport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public airport area"
+    },
+    {
+      "name": "Visby Hamnterminal",
+      "location": "Visby",
+      "coordinates": {
+        "latitude": 57.638,
+        "longitude": 18.287
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public ferry terminal"
+    },
+    {
+      "name": "Nynäshamn Terminal",
+      "location": "Nynäshamn",
+      "coordinates": {
+        "latitude": 58.9034,
+        "longitude": 17.9479
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public ferry terminal"
+    },
+    {
+      "name": "Kapellskär Hamn",
+      "location": "Norrtälje",
+      "coordinates": {
+        "latitude": 59.721,
+        "longitude": 19.065
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public ferry harbour"
+    },
+    {
+      "name": "Varberg Fästning",
+      "location": "Varberg",
+      "coordinates": {
+        "latitude": 57.1062,
+        "longitude": 12.2398
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic landmark"
+    },
+    {
+      "name": "Mariefred Gripsholm",
+      "location": "Mariefred",
+      "coordinates": {
+        "latitude": 59.2597,
+        "longitude": 17.427
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic landmark"
+    },
+    {
+      "name": "Sigtuna Rådhus",
+      "location": "Sigtuna",
+      "coordinates": {
+        "latitude": 59.6168,
+        "longitude": 17.7207
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic landmark"
+    },
+    {
+      "name": "Skansen Kronan",
+      "location": "Gothenburg",
+      "coordinates": {
+        "latitude": 57.6973,
+        "longitude": 11.9556
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic landmark"
+    },
+    {
+      "name": "Bohus Fästning",
+      "location": "Kungälv",
+      "coordinates": {
+        "latitude": 57.861,
+        "longitude": 11.999
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic landmark"
+    },
+    {
+      "name": "Stockholm Riddarholmen",
+      "location": "Stockholm",
+      "coordinates": {
+        "latitude": 59.3248,
+        "longitude": 18.0645
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic area"
+    },
+    {
+      "name": "Stockholm Djurgården",
+      "location": "Stockholm",
+      "coordinates": {
+        "latitude": 59.327,
+        "longitude": 18.103
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park area"
+    },
+    {
+      "name": "Göteborg Masthuggskyrkan",
+      "location": "Gothenburg",
+      "coordinates": {
+        "latitude": 57.6969,
+        "longitude": 11.9428
+      },
+      "type": "historic_site",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public landmark"
+    },
+    {
+      "name": "Malmö Pildammsparken",
+      "location": "Malmö",
+      "coordinates": {
+        "latitude": 55.59,
+        "longitude": 12.993
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Uppsala Botaniska Trädgården",
+      "location": "Uppsala",
+      "coordinates": {
+        "latitude": 59.8524,
+        "longitude": 17.6308
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public garden"
+    },
+    {
+      "name": "Linköping Gamla Linköping",
+      "location": "Linköping",
+      "coordinates": {
+        "latitude": 58.405,
+        "longitude": 15.589
+      },
+      "type": "historic_district",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public historic district"
+    },
+    {
+      "name": "Örebro Stadsparken",
+      "location": "Örebro",
+      "coordinates": {
+        "latitude": 59.275,
+        "longitude": 15.215
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Västerås Djäkneberget",
+      "location": "Västerås",
+      "coordinates": {
+        "latitude": 59.612,
+        "longitude": 16.54
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Helsingborg Sofiero",
+      "location": "Helsingborg",
+      "coordinates": {
+        "latitude": 56.083,
+        "longitude": 12.66
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Lund Botaniska Trädgården",
+      "location": "Lund",
+      "coordinates": {
+        "latitude": 55.703,
+        "longitude": 13.203
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public garden"
+    },
+    {
+      "name": "Norrköping Carl Johans Park",
+      "location": "Norrköping",
+      "coordinates": {
+        "latitude": 58.594,
+        "longitude": 16.184
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Jönköping Stadsparken",
+      "location": "Jönköping",
+      "coordinates": {
+        "latitude": 57.785,
+        "longitude": 14.15
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Gävle Boulognerskogen",
+      "location": "Gävle",
+      "coordinates": {
+        "latitude": 60.67,
+        "longitude": 17.14
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Sundsvall Norra Berget",
+      "location": "Sundsvall",
+      "coordinates": {
+        "latitude": 62.4,
+        "longitude": 17.3
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public viewpoint"
+    },
+    {
+      "name": "Umeå Vänortsparken",
+      "location": "Umeå",
+      "coordinates": {
+        "latitude": 63.824,
+        "longitude": 20.27
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Luleå Gültzauudden",
+      "location": "Luleå",
+      "coordinates": {
+        "latitude": 65.58,
+        "longitude": 22.16
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public area"
+    },
+    {
+      "name": "Karlstad Mariebergsskogen",
+      "location": "Karlstad",
+      "coordinates": {
+        "latitude": 59.37,
+        "longitude": 13.49
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Östersund Badhusparken",
+      "location": "Östersund",
+      "coordinates": {
+        "latitude": 63.18,
+        "longitude": 14.64
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Kalmar Stadsparken",
+      "location": "Kalmar",
+      "coordinates": {
+        "latitude": 56.66,
+        "longitude": 16.36
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Halmstad Norre Katts Park",
+      "location": "Halmstad",
+      "coordinates": {
+        "latitude": 56.676,
+        "longitude": 12.86
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Växjö Linnéparken",
+      "location": "Växjö",
+      "coordinates": {
+        "latitude": 56.879,
+        "longitude": 14.805
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Skövde Boulognerskogen",
+      "location": "Skövde",
+      "coordinates": {
+        "latitude": 58.39,
+        "longitude": 13.85
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Borås Stadsparken Zoo",
+      "location": "Borås",
+      "coordinates": {
+        "latitude": 57.718,
+        "longitude": 12.94
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Trollhättan Slussområdet",
+      "location": "Trollhättan",
+      "coordinates": {
+        "latitude": 58.284,
+        "longitude": 12.279
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public locks area"
+    },
+    {
+      "name": "Uddevalla Strandpromenaden",
+      "location": "Uddevalla",
+      "coordinates": {
+        "latitude": 58.35,
+        "longitude": 11.94
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public promenade"
+    },
+    {
+      "name": "Falun Stadsparken",
+      "location": "Falun",
+      "coordinates": {
+        "latitude": 60.607,
+        "longitude": 15.635
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Kristianstad Tivoliparken",
+      "location": "Kristianstad",
+      "coordinates": {
+        "latitude": 56.03,
+        "longitude": 14.155
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Karlskrona Hoglands Park",
+      "location": "Karlskrona",
+      "coordinates": {
+        "latitude": 56.16,
+        "longitude": 15.59
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Visby Botaniska Trädgården",
+      "location": "Visby",
+      "coordinates": {
+        "latitude": 57.643,
+        "longitude": 18.292
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public garden"
+    },
+    {
+      "name": "Nyköping Stadsparken",
+      "location": "Nyköping",
+      "coordinates": {
+        "latitude": 58.752,
+        "longitude": 17.01
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Riksbron Stockholm",
+      "location": "Stockholm",
+      "coordinates": {
+        "latitude": 59.328,
+        "longitude": 18.067
+      },
+      "type": "bridge",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public bridge area"
+    },
+    {
+      "name": "Västerbron Stockholm",
+      "location": "Stockholm",
+      "coordinates": {
+        "latitude": 59.324,
+        "longitude": 18.03
+      },
+      "type": "bridge",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public bridge area"
+    },
+    {
+      "name": "Älvsborgsbron",
+      "location": "Gothenburg",
+      "coordinates": {
+        "latitude": 57.69,
+        "longitude": 11.9
+      },
+      "type": "bridge",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public bridge area"
+    },
+    {
+      "name": "Hisingsbron",
+      "location": "Gothenburg",
+      "coordinates": {
+        "latitude": 57.714,
+        "longitude": 11.967
+      },
+      "type": "bridge",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public bridge area"
+    },
+    {
+      "name": "Universitetsbron Malmö",
+      "location": "Malmö",
+      "coordinates": {
+        "latitude": 55.611,
+        "longitude": 13.0
+      },
+      "type": "bridge",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public bridge area"
+    },
+    {
+      "name": "Sundsvallsbron",
+      "location": "Sundsvall",
+      "coordinates": {
+        "latitude": 62.388,
+        "longitude": 17.34
+      },
+      "type": "bridge",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public bridge area"
+    },
+    {
+      "name": "Umeälvsbron",
+      "location": "Umeå",
+      "coordinates": {
+        "latitude": 63.825,
+        "longitude": 20.26
+      },
+      "type": "bridge",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public bridge area"
+    },
+    {
+      "name": "Tjörnbron",
+      "location": "Stenungsund",
+      "coordinates": {
+        "latitude": 58.059,
+        "longitude": 11.78
+      },
+      "type": "bridge",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public bridge area"
+    },
+    {
+      "name": "Uddevallabron",
+      "location": "Uddevalla",
+      "coordinates": {
+        "latitude": 58.347,
+        "longitude": 11.845
+      },
+      "type": "bridge",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public bridge area"
+    },
+    {
+      "name": "Motalabron",
+      "location": "Motala",
+      "coordinates": {
+        "latitude": 58.535,
+        "longitude": 15.04
+      },
+      "type": "bridge",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public bridge area"
+    },
+    {
+      "name": "Vallsundsbron",
+      "location": "Östersund",
+      "coordinates": {
+        "latitude": 63.159,
+        "longitude": 14.61
+      },
+      "type": "bridge",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public bridge area"
+    },
+    {
+      "name": "Strömsundsbron",
+      "location": "Strömsund",
+      "coordinates": {
+        "latitude": 63.852,
+        "longitude": 15.555
+      },
+      "type": "bridge",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public bridge area"
+    },
+    {
+      "name": "Lidingöbron",
+      "location": "Stockholm",
+      "coordinates": {
+        "latitude": 59.343,
+        "longitude": 18.13
+      },
+      "type": "bridge",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public bridge area"
+    },
+    {
+      "name": "Johanneshovsbron",
+      "location": "Stockholm",
+      "coordinates": {
+        "latitude": 59.303,
+        "longitude": 18.08
+      },
+      "type": "bridge",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public bridge area"
+    },
+    {
+      "name": "Årstabron",
+      "location": "Stockholm",
+      "coordinates": {
+        "latitude": 59.305,
+        "longitude": 18.045
+      },
+      "type": "bridge",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public bridge area"
+    },
+    {
+      "name": "Nordre Älvbron",
+      "location": "Kungälv",
+      "coordinates": {
+        "latitude": 57.87,
+        "longitude": 12.01
+      },
+      "type": "bridge",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public bridge area"
+    },
+    {
+      "name": "Alnöbron",
+      "location": "Sundsvall",
+      "coordinates": {
+        "latitude": 62.42,
+        "longitude": 17.4
+      },
+      "type": "bridge",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public bridge area"
+    },
+    {
+      "name": "Obbola Bridge",
+      "location": "Umeå",
+      "coordinates": {
+        "latitude": 63.7,
+        "longitude": 20.3
+      },
+      "type": "bridge",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public bridge area"
+    },
+    {
+      "name": "Kista Science City",
+      "location": "Stockholm",
+      "coordinates": {
+        "latitude": 59.405,
+        "longitude": 17.95
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public area"
+    },
+    {
+      "name": "Hyllie Stationstorget",
+      "location": "Malmö",
+      "coordinates": {
+        "latitude": 55.563,
+        "longitude": 12.976
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Skellefteå Stadsparken",
+      "location": "Skellefteå",
+      "coordinates": {
+        "latitude": 64.75,
+        "longitude": 20.95
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Piteå Stadsparken",
+      "location": "Piteå",
+      "coordinates": {
+        "latitude": 65.317,
+        "longitude": 21.48
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Boden Stadsparken",
+      "location": "Boden",
+      "coordinates": {
+        "latitude": 65.825,
+        "longitude": 21.69
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Haparanda Stadsparken",
+      "location": "Haparanda",
+      "coordinates": {
+        "latitude": 65.836,
+        "longitude": 24.136
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Ystad Sandskogen",
+      "location": "Ystad",
+      "coordinates": {
+        "latitude": 55.43,
+        "longitude": 13.83
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Trelleborg Stadsparken",
+      "location": "Trelleborg",
+      "coordinates": {
+        "latitude": 55.375,
+        "longitude": 13.16
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Ängelholm Rönne Å",
+      "location": "Ängelholm",
+      "coordinates": {
+        "latitude": 56.242,
+        "longitude": 12.86
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public riverside"
+    },
+    {
+      "name": "Landskrona Stadsparken",
+      "location": "Landskrona",
+      "coordinates": {
+        "latitude": 55.87,
+        "longitude": 12.83
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Eslöv Stadsparken",
+      "location": "Eslöv",
+      "coordinates": {
+        "latitude": 55.839,
+        "longitude": 13.304
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Hässleholm Hembygdsparken",
+      "location": "Hässleholm",
+      "coordinates": {
+        "latitude": 56.159,
+        "longitude": 13.766
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Alingsås Nolhaga",
+      "location": "Alingsås",
+      "coordinates": {
+        "latitude": 57.933,
+        "longitude": 12.517
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Lidköping Rörstrand",
+      "location": "Lidköping",
+      "coordinates": {
+        "latitude": 58.505,
+        "longitude": 13.16
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public area"
+    },
+    {
+      "name": "Mariestad Ekudden",
+      "location": "Mariestad",
+      "coordinates": {
+        "latitude": 58.71,
+        "longitude": 13.82
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public area"
+    },
+    {
+      "name": "Vänersborg Skräcklan",
+      "location": "Vänersborg",
+      "coordinates": {
+        "latitude": 58.38,
+        "longitude": 12.32
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public park"
+    },
+    {
+      "name": "Falkenberg Skrea Strand",
+      "location": "Falkenberg",
+      "coordinates": {
+        "latitude": 56.885,
+        "longitude": 12.51
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public beach"
+    },
+    {
+      "name": "Varberg Apelviken",
+      "location": "Varberg",
+      "coordinates": {
+        "latitude": 57.09,
+        "longitude": 12.25
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public beach"
+    },
+    {
+      "name": "Kungsbacka Tölö Ängar",
+      "location": "Kungsbacka",
+      "coordinates": {
+        "latitude": 57.49,
+        "longitude": 12.08
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public area"
+    },
+    {
+      "name": "Motala Varamon",
+      "location": "Motala",
+      "coordinates": {
+        "latitude": 58.54,
+        "longitude": 15.04
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public beach"
+    },
+    {
+      "name": "Hudiksvall Malnbaden",
+      "location": "Hudiksvall",
+      "coordinates": {
+        "latitude": 61.73,
+        "longitude": 17.12
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public beach"
+    },
+    {
+      "name": "Örnsköldsvik Paradisbadet",
+      "location": "Örnsköldsvik",
+      "coordinates": {
+        "latitude": 63.29,
+        "longitude": 18.72
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public area"
+    },
+    {
+      "name": "Stortorget Karlshamn",
+      "location": "Karlshamn",
+      "coordinates": {
+        "latitude": 56.1706,
+        "longitude": 14.8619
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Ronneby Torg",
+      "location": "Ronneby",
+      "coordinates": {
+        "latitude": 56.2104,
+        "longitude": 15.276
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Sölvesborg Stortorget",
+      "location": "Sölvesborg",
+      "coordinates": {
+        "latitude": 56.0521,
+        "longitude": 14.5753
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Bromölla Torg",
+      "location": "Bromölla",
+      "coordinates": {
+        "latitude": 56.075,
+        "longitude": 14.469
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Osby Torg",
+      "location": "Osby",
+      "coordinates": {
+        "latitude": 56.3817,
+        "longitude": 13.9936
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Höör Torg",
+      "location": "Höör",
+      "coordinates": {
+        "latitude": 55.9344,
+        "longitude": 13.5385
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Hörby Torg",
+      "location": "Hörby",
+      "coordinates": {
+        "latitude": 55.853,
+        "longitude": 13.6609
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Sjöbo Torg",
+      "location": "Sjöbo",
+      "coordinates": {
+        "latitude": 55.6313,
+        "longitude": 13.7062
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Tomelilla Torg",
+      "location": "Tomelilla",
+      "coordinates": {
+        "latitude": 55.5429,
+        "longitude": 13.9546
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Klippan Torg",
+      "location": "Klippan",
+      "coordinates": {
+        "latitude": 56.1356,
+        "longitude": 13.1309
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Åstorp Torg",
+      "location": "Åstorp",
+      "coordinates": {
+        "latitude": 56.1357,
+        "longitude": 12.9443
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Bjuv Torg",
+      "location": "Bjuv",
+      "coordinates": {
+        "latitude": 56.0837,
+        "longitude": 12.9191
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Svedala Torg",
+      "location": "Svedala",
+      "coordinates": {
+        "latitude": 55.5079,
+        "longitude": 13.2351
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Vellinge Torg",
+      "location": "Vellinge",
+      "coordinates": {
+        "latitude": 55.4712,
+        "longitude": 13.0197
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Lomma Hamn",
+      "location": "Lomma",
+      "coordinates": {
+        "latitude": 55.6724,
+        "longitude": 13.0685
+      },
+      "type": "harbor",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public harbour"
+    },
+    {
+      "name": "Kävlinge Torg",
+      "location": "Kävlinge",
+      "coordinates": {
+        "latitude": 55.7919,
+        "longitude": 13.1102
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Staffanstorp Stortorget",
+      "location": "Staffanstorp",
+      "coordinates": {
+        "latitude": 55.6428,
+        "longitude": 13.2064
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Burlöv Centrum",
+      "location": "Arlöv",
+      "coordinates": {
+        "latitude": 55.6402,
+        "longitude": 13.0778
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public area"
+    },
+    {
+      "name": "Laholm Torg",
+      "location": "Laholm",
+      "coordinates": {
+        "latitude": 56.5121,
+        "longitude": 13.0437
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Markaryd Torg",
+      "location": "Markaryd",
+      "coordinates": {
+        "latitude": 56.4614,
+        "longitude": 13.5964
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Osby Station",
+      "location": "Osby",
+      "coordinates": {
+        "latitude": 56.3817,
+        "longitude": 13.9936
+      },
+      "type": "public_transport",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public transport hub"
+    },
+    {
+      "name": "Älmhult Torg",
+      "location": "Älmhult",
+      "coordinates": {
+        "latitude": 56.5515,
+        "longitude": 14.1383
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Tingsryd Torg",
+      "location": "Tingsryd",
+      "coordinates": {
+        "latitude": 56.5247,
+        "longitude": 14.9797
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Lessebo Torg",
+      "location": "Lessebo",
+      "coordinates": {
+        "latitude": 56.7519,
+        "longitude": 15.2697
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Nybro Torg",
+      "location": "Nybro",
+      "coordinates": {
+        "latitude": 56.7446,
+        "longitude": 15.9071
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Emmaboda Torg",
+      "location": "Emmaboda",
+      "coordinates": {
+        "latitude": 56.6327,
+        "longitude": 15.5365
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Högsby Torg",
+      "location": "Högsby",
+      "coordinates": {
+        "latitude": 57.1656,
+        "longitude": 16.0256
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Vimmerby Astrid Lindgrens Värld",
+      "location": "Vimmerby",
+      "coordinates": {
+        "latitude": 57.674,
+        "longitude": 15.843
+      },
+      "type": "tourism",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public attraction area"
+    },
+    {
+      "name": "Tranås Torg",
+      "location": "Tranås",
+      "coordinates": {
+        "latitude": 58.0372,
+        "longitude": 14.9782
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    },
+    {
+      "name": "Vetlanda Torg",
+      "location": "Vetlanda",
+      "coordinates": {
+        "latitude": 57.4289,
+        "longitude": 15.0776
+      },
+      "type": "public_square",
+      "status": "available",
+      "country": "SE",
+      "source_url": "https://webcamcollections.com/countries/sweden",
+      "notes": "Public square"
+    }
+  ],
+  "open_source_camera_projects_sweden": [
+    {
+      "name": "OpenStreetMap Sweden Camera Points",
+      "type": "distributed",
+      "access": "public_api",
+      "documentation_url": "https://www.openstreetmap.org"
+    },
+    {
+      "name": "Fosspilot Swedish Streams",
+      "type": "live_streams",
+      "access": "stream_list",
+      "url": "https://www.fosspilot.com"
+    },
+    {
+      "name": "Chilloutzone Sweden Cameras",
+      "type": "public_places",
+      "access": "direct_access",
+      "description": "Swedish public camera collection"
+    }
+  ]
+}

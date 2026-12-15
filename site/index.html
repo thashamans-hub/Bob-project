@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BOB // ECHO-7 — Born From Legend, Built For You</title>
+  <meta name="description" content="Bob (BoBrishio Morkl, ECHO-7) — en personlig AI-assistent med röst, verktyg, livekarta, smart home och pro-HUD.">
+  <style>
+    :root{--bg:#070b12;--panel:#0d141d;--panel2:#141d29;--line:#24364d;--cyan:#5fdcff;--violet:#8b7cff;--gold:#ffd36a;--text:#e8f7ff;--muted:#8fb3c7;}
+    *{box-sizing:border-box} body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:radial-gradient(1200px 700px at 50% -10%,#13263a 0%,#0a1522 45%,var(--bg) 100%);color:var(--text);}
+    .wrap{max-width:1100px;margin:0 auto;padding:32px 20px 60px} .hero{padding:48px 28px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(20,29,41,.9),rgba(13,20,29,.85));border-radius:18px;box-shadow:0 20px 80px rgba(0,0,0,.35)}
+    .kicker{color:var(--gold);font-weight:700;letter-spacing:.18em;font-size:12px} h1{margin:10px 0 8px;font-size:clamp(40px,7vw,72px);line-height:.95;letter-spacing:.03em} h1 span{color:var(--cyan)}
+    .tag{font-size:18px;color:var(--muted);margin:0 0 20px} .lead{max-width:780px;font-size:17px;line-height:1.7;color:#cfe5f2}
+    .badges{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0} .badge{padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:rgba(95,220,255,.06);color:var(--text);font-size:13px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:28px}
+    .card{padding:20px;border:1px solid var(--line);border-radius:14px;background:rgba(13,20,29,.72)} .card h3{margin:0 0 8px;color:var(--cyan);font-size:16px} .card p{margin:0;color:var(--muted);line-height:1.6;font-size:14px}
+    .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px} .btn{display:inline-block;padding:12px 16px;border-radius:10px;text-decoration:none;font-weight:700;border:1px solid var(--line)}
+    .btn.primary{background:var(--cyan);color:#041018;border-color:var(--cyan)} .btn.secondary{color:var(--text);background:rgba(255,255,255,.02)}
+    footer{margin-top:28px;color:var(--muted);font-size:13px} code{background:#0b1622;padding:2px 6px;border-radius:6px;border:1px solid #1c3045}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div class="kicker">BOBRISHIO MORKL // ECHO-7</div>
+      <h1>BOB <span>//</span> ECHO-7</h1>
+      <p class="tag">Born From Legend, Built For You.</p>
+      <p class="lead">Bob är den ombyggda efterföljaren till JARVIS-andan — en personlig AI-assistent som kan lyssna, prata, agera, styra verktyg, visa livekarta med Sveriges gratiskameror och hjälpa dig i ett pro-HUD. Lugn, precis, lojal och byggd för verklig användning.</p>
+      <div class="badges">
+        <div class="badge">166+ Actions</div><div class="badge">54+ Plugins</div><div class="badge">Live Map / Cameras</div><div class="badge">Smart Home</div><div class="badge">10s Question Timeout</div><div class="badge">ECHO-7 HUD</div>
+      </div>
+      <div class="cta">
+        <a class="btn primary" href="https://gaggo-projects.netlify.app/">Fast sida</a>
+        <a class="btn secondary" href="#features">Funktioner</a>
+      </div>
+      <div class="grid" id="features">
+        <div class="card"><h3>Livekarta</h3><p>Sveriges gratiskameror via Trafikverket/LiveTrafik + WebcamCollections + egna HTTPS-kameror. Filter, export, kopiera länk, fullscreen.</p></div>
+        <div class="card"><h3>Smart Home</h3><p>Styr lampor, switchar, scener och rutiner via Home Assistant/webhook genom <code>google_home</code>-action.</p></div>
+        <div class="card"><h3>Pro HUD</h3><p>Ren ECHO-7-visage, mörk cyan/violet-tema, tydlig status och Bob-identitet utan textklotter.</p></div>
+        <div class="card"><h3>Autonomt flöde</h3><p>Om Bob ställer en fråga och inget svar kommer på 10s fortsätter han arbetet i bakgrunden istället för att blockera.</p></div>
+      </div>
+      <footer>BOB // ECHO-7 — Born From Legend, Built For You. Denna sida är redo att publiceras på Netlify/GitHub Pages som en fast projektsida.</footer>
+    </section>
+  </div>
+</body>
+</html>

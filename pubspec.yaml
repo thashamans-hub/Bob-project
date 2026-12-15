@@ -1,0 +1,45 @@
+Name: bob
+version: 1.0.0
+description: A personal AI assistant running on Windows, utilizing OpenRouter for LLM inference and various local actions.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  http: ^1.2.0
+  audioplayers: ^6.0.0
+  audio_session: ^0.1.18
+  just_audio: ^0.9.36
+  speech_to_text: ^7.0.0 # For system speech recognition
+  flutter_sound: ^9.3.4 # Alternative audio handling
+  google_generative_ai: ^0.4.0 # Official Google Gen AI SDK for newer models
+  json_path: ^0.7.0
+  path_provider: ^2.1.2
+  intl: ^0.18.1
+  webview_flutter: ^4.7.0 # For browser control if needed
+  screen_util: ^5.0.7
+  flutter_svg: ^2.0.9
+  url_launcher: ^6.2.4
+  share_plus: ^7.2.1
+  permission_handler: ^11.3.0
+  connectivity_plus: ^5.0.2
+  device_info_plus: ^9.1.1
+  flutter_local_notifications: ^17.1.2 # For system notifications
+  rxdart: ^0.28.0
+  uuid: ^4.4.0
+  dartz: ^0.10.1
+  equatable: ^2.0.5
+  flutter_markdown: ^0.7.0+1
+  web_socket_channel: ^3.0.1 # For WebSocket connection to JARVIS server
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true

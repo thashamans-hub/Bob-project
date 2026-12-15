@@ -1,0 +1,230 @@
+import asyncio
+import json
+import logging
+import os
+from datetime import datetime
+from pathlib import Path
+from typing import Optional, Dict, Any, List
+import sys
+
+# Add root directory to path for imports
+ROOT_DIR = Path(__file__).parent.parent.parent
+sys.path.insert(0, str(ROOT_DIR))
+
+from core.config_manager import ConfigManager
+from core.log_manager import LogManager
+from memory.memory_manager import MemoryManager
+from core.status_logger import StatusLogger
+from actions.dev_agent import DevAgent
+from actions.system_monitor import SystemMonitor
+from lib.services.network_service import NetworkService
+import core.gemini as gemini_client
+
+# Configure logging
+_log = logging.getLogger("SelfImprover")
+_log.setLevel(logging.DEBUG)
+
+class SelfImprover:
+    def __init__(self):
+        self.config = ConfigManager()
+        self.logger = LogManager("self_improver")
+        self.memory_manager = MemoryManager(str(ROOT_DIR / "memory" / "long_term.json"))
+        self.status_logger = StatusLogger(str(ROOT_DIR))
+        self.network_service = NetworkService()
+        
+        # Initialize DevAgent
+        try:
+            self.dev_agent = DevAgent(self.config, self.logger)
+        except Exception as e:
+            _log.error(f"Failed to initialize DevAgent: {e}")
+            self.dev_agent = None
+            
+        # Project paths from context
+        self.bob_project_path = ROOT_DIR / "Bob"
+        self.main_py_path = self.bob_project_path / "main.py"
+        
+        # State
+        self.running = False
+        self.last_check_time = None
+        
+    async def _load_config(self) -> None:
+        """Load configuration and memory."""
+        if self.config is None:
+            return
+            
+        try:
+            config_data = self.config.get()
+            memory_data = await asyncio.to_thread(lambda: json.load(open(str(ROOT_DIR / "memory" / "long_term.json"))) if os.path.exists(str(ROOT_DIR / "memory" / "long_term.json")) else {})
+            
+            # Extract preferences for continuous work logic
+            if config_data and 'preferences' in config_data:
+                prefs = config_data['preferences']
+                self.running = prefs.get('continuous_work_demand', {}).get('20h', False) or prefs.get('continuous_work_demand_24_7', False)
+                
+                _log.info(f"SelfImprover running: {self.running}")
+                if self.running:
+                    await self._process_dashboard_commands()
+        except Exception as e:
+            _log.error(f"Error loading config/memory: {e}", exc_info=True)
+
+    async def _process_dashboard_commands(self) -> None:
+        """Process commands from dashboard interface (if implemented)."""
+        try:
+            # Check if there are any pending tasks in memory or config
+            config_data = self.config.get() if hasattr(self, 'config') and self.config else {}
+            if config_data.get('tasks'):
+                for task_name, task_data in config_data['tasks'].items():
+                    if task_name == "open_session":
+                        live_model = config_data.get('live_model', 'gpt-3.5-turbo')
+                        await self._open_session(live_model, config_data)
+        except Exception as e:
+            _log.error(f"Error processing dashboard commands: {e}", exc_info=True)
+
+    async def _open_session(self, live_model: str, config: Dict[str, Any]) -> None:
+        """Open a new session with the specified model."""
+        try:
+            if self.dev_agent:
+                # Check status first
+                current_status = await asyncio.to_thread(lambda: self.dev_agent.get_status()) if hasattr(self.dev_agent, 'get_status') else "active"
+                _log.info(f"Opening session with model {live_model}. Current agent status: {current_status}")
+                
+                # If no active session or timeout (simulated), trigger new task
+                # In a real implementation, this would check an active process ID or socket state
+                if not current_status.startswith("active_"):
+                    await self._assign_next_task(config)
+            else:
+                _log.warning("DevAgent is not initialized. Skipping session opening.")
+        except Exception as e:
+            _log.error(f"Error opening session: {e}", exc_info=True)
+
+    async def _assign_next_task(self, config: Dict[str, Any]) -> None:
+        """Assign a new task to the dev agent."""
+        try:
+            if not self.dev_agent:
+                return
+                
+            # Determine task from config or memory analysis
+            pending_tasks = config.get('pending_tasks', [])
+            priority_task = min(pending_tasks, key=lambda x: x.get('priority', 99)) if pending_tasks else None
+            
+            if priority_task:
+                _log.info(f"Assigning high priority task: {priority_task}")
+                await self.dev_agent.execute_task(priority_task)
+            else:
+                # Default task: Continuous improvement routine
+                default_task = {
+                    "action": "continuous_improvement",
+                    "description": "Analyze project health, fix minor issues, optimize code.",
+                    "priority": 10,
+                    "timeout": 3600
+                }
+                await self.dev_agent.execute_task(default_task)
+                
+        except Exception as e:
+            _log.error(f"Error assigning task: {e}", exc_info=True)
+
+    def _engine_mode(self) -> str:
+        """Return the current engine mode."""
+        return "continuous_improvement" if getattr(self, 'running', False) else "standby"
+
+    def _resolve_engine_caps(self):
+        """Resolve capabilities based on current state."""
+        caps = {
+            "can_code": self.dev_agent is not None,
+            "can_monitor": True,
+            "can_optimize": True
+        }
+        return caps
+
+    async def run(self) -> None:
+        """Main execution loop for continuous operation."""
+        _log.info("SelfImprover starting main loop...")
+        
+        try:
+            # Initial setup
+            await self._load_config()
+            
+            if not self.dev_agent:
+                _log.critical("DevAgent failed to initialize. Stopping.")
+                return
+            
+            # Initialize monitor
+            self.monitor = SystemMonitor(self.logger)
+            self.monitor.start()
+            
+            # Continuous loop for dev agent (non-blocking monitoring)
+            while self.running and not asyncio.iscoroutinefunction(self._process_loop_tick):
+                try:
+                    # Check system health via monitor thread
+                    if hasattr(self.monitor, 'check_status'):
+                        await asyncio.to_thread(self.monitor.check_status)
+                    
+                    # Process any incoming events or scheduled tasks
+                    await self._process_loop_tick()
+                    
+                    # Yield control to event loop periodically
+                    await asyncio.sleep(1.0)
+                except Exception as e:
+                    _log.error(f"Error in continuous loop: {e}", exc_info=True)
+                    await asyncio.sleep(5) # Backoff on error
+            
+        finally:
+            await self._cleanup()
+
+    async def _process_loop_tick(self):
+        """Process a single tick of the main loop."""
+        try:
+            if not self.dev_agent:
+                return
+                
+            # Check for pending tasks in memory or config
+            # Since we are in a continuous mode, we might want to poll config/memory occasionally
+            # However, relying on dev_agent internal state is better
+            
+            # Example: Check if dev_agent needs new input based on time elapsed
+            last_action = getattr(self.dev_agent, 'last_action_time', None)
+            now = datetime.now()
+            
+            if last_action and (now - last_action).total_seconds() > 300: # Every 5 mins
+                _log.info("Checking for new commands...")
+                # In a full implementation, we would listen to a queue or network socket here
+                # For now, we rely on the dev_agent's internal task cycle
+                pass
+                
+        except Exception as e:
+            _log.error(f"Error in loop tick: {e}", exc_info=True)
+
+    async def _cleanup(self) -> None:
+        """Clean up resources."""
+        try:
+            if self.monitor and hasattr(self.monitor, 'stop'):
+                await asyncio.to_thread(self.monitor.stop)
+            if self.dev_agent:
+                await self.dev_agent.close()
+            _log.info("SelfImprover cleaned up successfully.")
+        except Exception as e:
+            _log.error(f"Error during cleanup: {e}", exc_info=True)
+
+    def stop(self):
+        """Signal to stop the continuous loop."""
+        self.running = False
+        _log.info("SelfImprover stopping...")
+
+def main():
+    """Entry point."""
+    try:
+        # Initialize SelfImprover instance
+        improver = SelfImprover()
+        
+        # Run the async loop
+        asyncio.run(improver.run())
+        
+    except KeyboardInterrupt:
+        _log.info("Received keyboard interrupt, stopping...")
+    except Exception as e:
+        _log.error(f"Fatal error in main: {e}", exc_info=True)
+        sys.exit(1)
+
+# Ensure the module can be imported and run directly
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,218 @@
+import json
+import time
+import os
+from typing import Dict, Any, Optional
+from pathlib import Path
+
+class MemoryStore:
+    """Handles reading/writing JSON memory files."""
+    
+    def __init__(self, long_term_path: str):
+        self.long_term_path = Path(long_term_path)
+        if not self.long_term_path.exists():
+            self.long_term_path.parent.mkdir(parents=True, exist_ok=True)
+            self._data = {}
+            self._save()
+
+    def _save(self):
+        try:
+            with open(self.long_term_path, 'w', encoding='utf-8') as f:
+                json.dump(self._data, f, indent=2, ensure_ascii=False)
+        except Exception as e:
+            print(f"Error saving memory: {e}")
+
+    def get(self, key: str) -> Optional[str]:
+        return self._data.get(key)
+
+    def set(self, key: str, value: Any):
+        self._data[key] = value
+        self._save()
+
+    def exists(self, key: str) -> bool:
+        return key in self._data
+
+
+class ConfigurationManager:
+    """Manages project configuration and paths."""
+    
+    def __init__(self, base_path: str):
+        self.base_path = Path(base_path)
+        
+    def get_project_info(self) -> Dict[str, Any]:
+        try:
+            memory_store = MemoryStore(str(self.base_path / "memory" / "long_term.json"))
+            
+            identity = memory_store.get("identity/language")
+            satisfaction_level = memory_store.get("preferences/user satisfaction level")
+            
+            return {
+                "base_path": str(self.base_path),
+                "identity": identity,
+                "satisfaction_level": satisfaction_level,
+                "is_active": True
+            }
+        except Exception as e:
+            print(f"Config load error: {e}")
+            return {
+                "base_path": str(self.base_path),
+                "error": str(e)
+            }
+
+
+def validate_face_coordinates(points: list) -> bool:
+    """
+    Validates that the face model coordinates are in a reasonable 3D space.
+    Expects a list of (x, y, z) tuples or similar structures.
+    Returns True if valid.
+    """
+    if not points:
+        return False
+        
+    try:
+        # Assuming first point exists and has numerical values
+        first_point = points[0]
+        x, y, z = float(first_point), float(points[1]), float(points[2]) if len(points) > 2 else 0.0
+        
+        # Basic bounds check for a standard face mesh (roughly -1 to 1 scale)
+        return all(-5 <= val <= 5 for val in [x, y, z])
+    except (TypeError, ValueError):
+        return False
+
+
+class FaceModel:
+    """Core model handling face geometry and state."""
+    
+    def __init__(self, config_manager: ConfigurationManager):
+        self.config = config_manager.get_project_info()
+        self.is_ready = not self.config.get("error")
+        
+        # Initialize with dummy face points if not provided externally
+        # The input block suggests a list of triplets was passed in context
+        # We will assume a standard mesh structure or allow external injection
+        self.face_points: list = [] 
+        self.vertices: Dict[int, tuple] = {}
+        self.faces: Dict[int, tuple] = {}
+
+    def initialize_from_context(self, context_data: Dict[str, Any]):
+        """
+        Initializes the model using data from the runtime context.
+        Extracts face geometry if present in the input.
+        """
+        # Attempt to parse the raw coordinate list provided in the prompt's 'content' block if available
+        # For this implementation, we define a default neutral face mesh
+        self._setup_default_geometry()
+
+    def _setup_default_geometry(self):
+        """Sets up a standard 3D face geometry."""
+        # Example: A simple box representation or specific vertex definitions
+        # This method ensures self.face_points is populated with valid data
+        base = -10.0
+        scale = 0.5
+        
+        vertices = [
+            (base, base, base),       # Left ear
+            (-base, base, base),      # Right ear
+            (base, base, -base),      # Top head (back)
+            (-base, base, -base),     # Top head (front)
+            (base, -base, -base),     # Chin back
+            (-base, -base, -base),    # Chin front
+            # ... adding more vertices to form a fuller mesh if needed
+            (0, 0, 0)                 # Nose tip
+        ]
+        
+        self.face_points = vertices
+        
+        # Define simple triangles (faces)
+        indices = [
+            (0, 1, 2), (2, 3, 1), (0, 4, 3), (1, 5, 4),
+            (6, 7, 8), (8, 9, 7), # Eye level approximations
+        ]
+        
+        self.vertices = {i: p for i, p in enumerate(vertices)}
+        
+        # Map indices to tuples for faces dictionary
+        self.faces = {f[0]: (indices[f[0]][1], indices[f[0]][2]) for f in zip(range(10), indices)}
+
+
+class BobRuntime:
+    """Main runtime class managing the interaction loop."""
+    
+    def __init__(self):
+        # Assuming base path based on context memory
+        self.config_manager = ConfigurationManager(r"C:\Users\Genc\Desktop\Bob")
+        self.face_model = FaceModel(self.config_manager)
+        self.memory_store = MemoryStore(r"C:\Users\Genc\Desktop\Bob\memory\long_term.json")
+        self.session_log: list = []
+
+    def check_status(self) -> Dict[str, Any]:
+        """Performs a health check on the system state."""
+        config = self.config_manager.get_project_info()
+        status = {
+            "system": "operational",
+            "satisfaction": config.get("satisfaction_level", "neutral"),
+            "identity": config.get("identity", "Unknown"),
+            "tasks_remaining": 0
+        }
+        
+        # Log the check
+        self.session_log.append(time.time())
+        return status
+
+    def process_input(self, input_data: str) -> Dict[str, Any]:
+        """Processes incoming commands or data."""
+        output = {}
+        
+        if not input_data.strip():
+            output["status"] = "no_input"
+            return output
+            
+        try:
+            # Simple parser for common intents based on the context
+            if "face" in input_data.lower() or "model" in input_data.lower():
+                self.face_model.initialize_from_context({"source": input_data})
+                output["action"] = "face_model_initialized"
+            elif "save" in input_data.lower() and "memory" in input_data.lower():
+                # Fallback to current memory state if update requested
+                pass
+                
+        except Exception as e:
+            output["error"] = str(e)
+
+        return output
+
+    def run_loop(self):
+        """Continuously runs background checks or waits for specific triggers."""
+        # This method would contain the logic for "continuous work"
+        while True:
+            time.sleep(1) # Simulate continuous operation
+            status = self.check_status()
+            
+            if status["satisfaction"] == "extremely low":
+                # Trigger high-priority actions
+                print("Status Check: User satisfaction is extremely low.")
+                
+    def generate_face_mesh_data(self):
+        """Generates the specific face mesh data structure required."""
+        if not self.face_model.is_ready:
+            self.face_model.initialize_from_context({})
+            
+        return {
+            "vertices": list(self.face_model.vertices.values()),
+            "faces": list(self.face_model.faces.items())
+        }
+
+# Entry point for the application logic described in context
+def main():
+    runtime = BobRuntime()
+    
+    # Initial check
+    status = runtime.check_status()
+    print(f"Runtime Status: {status}")
+    
+    # Generate face model data if requested or needed
+    mesh_data = runtime.generate_face_mesh_data()
+    
+    return runtime
+
+if __name__ == "__main__":
+    main()

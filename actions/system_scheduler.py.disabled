@@ -1,0 +1,184 @@
+import asyncio
+import json
+import logging
+import os
+import sys
+import time
+from datetime import datetime
+from typing import Callable, Optional, Dict, Any
+
+from core.status_logger import StatusLogger
+from actions.task_scheduler import TaskScheduler
+from core.config_manager import ConfigManager
+from lib.services.network_service import NetworkService
+from providers.registry import ProviderRegistry
+from memory.memory_manager import MemoryManager
+
+# Ensure logs directory exists
+LOG_DIR = os.path.join(os.path.dirname(__file__), "..", "logs")
+os.makedirs(LOG_DIR, exist_ok=True)
+
+logger = logging.getLogger("system_scheduler")
+status_logger = StatusLogger()
+
+
+class SystemScheduler:
+    def __init__(self):
+        self.config_manager = ConfigManager()
+        self.memory_manager = MemoryManager()
+        self.network_service = NetworkService()
+        self.task_scheduler = TaskScheduler()
+        self.providers = ProviderRegistry()
+        
+        # State
+        self.running = False
+        self.heartbeat_interval = 5.0  # seconds
+        self.status_log_interval = 30.0  # seconds
+        self.last_check_time: Optional[float] = None
+        self.next_task_check: Optional[float] = None
+        
+    async def _run_heartbeat(self) -> None:
+        """Periodically check system health and log status."""
+        while self.running:
+            try:
+                heartbeat_data = {
+                    "timestamp": time.time(),
+                    "running": self.running,
+                    "status_log_interval_remaining": self.status_log_interval - ((time.time() % self.status_log_interval))
+                }
+                
+                # Log status silently if interval requires it
+                await status_logger.log_status(heartbeat_data)
+                
+                # Wait for next heartbeat
+                await asyncio.sleep(self.heartbeat_interval)
+            except Exception as e:
+                logger.error(f"Heartbeat error: {e}", exc_info=True)
+                
+    async def _run_background_monitor(self) -> None:
+        """Monitor system resources and handle continuous background work."""
+        while self.running:
+            try:
+                # Check for continuous work demand
+                user_preferences = await self.memory_manager.get_preference("preferences/current feeling about bob")
+                continuous_work_demand = await self.memory_manager.get_preference("wishes/continuous work demand 20h")
+                
+                if continuous_work_demand and self.running:
+                    # Perform a small background task to satisfy "continuous action" without blocking main flow
+                    # This is a placeholder for actual background processing logic
+                    await asyncio.sleep(1.0)
+                    
+            except Exception as e:
+                logger.error(f"Background monitor error: {e}", exc_info=True)
+                
+    async def _run_proactive_mode(self) -> None:
+        """Handle proactive task assignment and scheduling based on user input or time."""
+        while self.running:
+            try:
+                # Check if a new task needs to be picked up
+                tasks = await self.task_scheduler.get_pending_tasks()
+                
+                if tasks:
+                    for task in tasks:
+                        await self.process_new_task(task)
+                        
+                # Wait before checking again
+                await asyncio.sleep(10.0)
+                
+            except Exception as e:
+                logger.error(f"Proactive mode error: {e}", exc_info=True)
+                
+    async def process_new_task(self, task_data: Dict[str, Any]) -> None:
+        """Process a new incoming task from the scheduler."""
+        try:
+            task_name = task_data.get("name")
+            task_function = task_data.get("function")
+            
+            if task_name and task_function:
+                logger.info(f"Scheduling task: {task_name}")
+                # Execute or queue the task based on scheduler logic
+                await self.task_scheduler.execute_task(task_name, task_function)
+        except Exception as e:
+            logger.error(f"Failed to process task {task_data}: {e}", exc_info=True)
+
+    async def _relay_phone_audio(self) -> None:
+        """Handle audio relay if a phone device is connected."""
+        while self.running:
+            try:
+                await asyncio.sleep(0.5)  # Polling check for connection state
+            except Exception as e:
+                logger.error(f"Audio relay error: {e}", exc_info=True)
+
+    def _on_phone_connected(self, device_info: Optional[Dict[str, Any]] = None) -> None:
+        """Callback when a phone connects."""
+        if device_info:
+            logger.info(f"Phone connected: {device_info}")
+
+    async def _process_dashboard_commands(self) -> None:
+        """Process commands sent from the web dashboard."""
+        while self.running:
+            try:
+                # Listen for WebSocket/HTTP commands here if implemented
+                await asyncio.sleep(0.1)
+            except Exception as e:
+                logger.error(f"Dashboard command processing error: {e}", exc_info=True)
+
+    def _engine_mode(self) -> str:
+        """Return the current operational mode."""
+        # Implementation depends on context not fully visible, defaulting to 'idle'
+        return "active_background"
+
+    async def _open_session(self, live_model: str, config: Dict[str, Any]) -> None:
+        """Initialize a new AI session with specified model and config."""
+        try:
+            logger.info(f"Opening session with model: {live_model}")
+            # Logic to initialize LLM client or other session resources would go here
+            # Ensure this doesn't block the scheduler's main loop unless necessary
+        except Exception as e:
+            logger.error(f"Failed to open session: {e}", exc_info=True)
+
+    async def run(self) -> None:
+        """Main entry point for the system scheduler."""
+        self.running = True
+        self.last_check_time = time.time()
+        
+        try:
+            # Ensure status logging is initialized
+            await status_logger.initialize()
+            
+            # Run concurrent tasks
+            tasks = [
+                asyncio.create_task(self._run_heartbeat()),
+                asyncio.create_task(self._run_background_monitor()),
+                asyncio.create_task(self._run_proactive_mode()),
+                asyncio.create_task(self._relay_phone_audio()),
+            ]
+            
+            # Keep running until explicitly stopped or a critical failure occurs
+            await asyncio.gather(*tasks, return_exceptions=True)
+            
+        except Exception as e:
+            logger.critical(f"System scheduler fatal error: {e}", exc_info=True)
+            status_logger.log_error("SystemScheduler", f"Critical failure: {str(e)}")
+        finally:
+            self.running = False
+            
+    def stop(self) -> None:
+        """Request graceful shutdown."""
+        if self.running:
+            logger.info("Stopping SystemScheduler...")
+            self.running = False
+
+
+async def main_scheduler_entry_point():
+    """Entry point when called directly from main.py or imported module."""
+    scheduler = SystemScheduler()
+    try:
+        await scheduler.run()
+    except KeyboardInterrupt:
+        print("\nInterrupted by user.")
+    finally:
+        await status_logger.cleanup()
+
+if __name__ == "__main__":
+    asyncio.run(main_scheduler_entry_point())

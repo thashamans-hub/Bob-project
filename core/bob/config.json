@@ -1,0 +1,43 @@
+{
+  "project_root": "C:\\Users\\Genc\\Desktop\\Bob",
+  "main_file": "main.py",
+  "memory_long_term": "C:\\Users\\Genc\\Desktop\\Bob\\memory\\long_term.json",
+  "memory_session_history": "C:\\Users\\Genc\\Desktop\\Bob\\memory\\session_history.jsonl",
+  "profiles": [
+    {
+      "name": "JarvisProfile",
+      "enabled": true,
+      "rules": {
+        "thread_safety": {
+          "strict": true,
+          "require_worker_thread": true,
+          "verify_return_type_str": true
+        },
+        "quiz_validation": {
+          "enforce_structure": true,
+          "required_keys": [
+            "question",
+            "options",
+            "answer"
+          ]
+        },
+        "error_handling": {
+          "silent_ignore": false,
+          "log_failures": true,
+          "throw_on_worker_error": true
+        }
+      },
+      "static_checks": {
+        "imports": "exact_match",
+        "cli_flags": "exact_match",
+        "data_keys": "exact_match"
+      },
+      "execution_policy": {
+        "continuous_work": true,
+        "max_idle_hours": 24,
+        "auto_assign_tasks_after_speech": true,
+        "no_unverified_success_reports": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "continuous_mode": true,
+  "dev_agent_enabled": true,
+  "auto_task_scheduler": {
+    "active": true,
+    "interval_seconds": 60,
+    "max_tasks_per_cycle": 5,
+    "prioritize_code_refactoring": true,
+    "prioritize_openrouter_integration": true,
+    "silent_execution": true,
+    "no_confirm_required": true
+  },
+  "background_workers": {
+    "status_monitor": true,
+    "log_manager": true,
+    "long_term_memory_updater": true,
+    "self_improver": true,
+    "code_helper": true
+  },
+  "execution_flags": {
+    "suppress_chatter": true,
+    "no_user_prompts": true,
+    "fail_silent": false,
+    "log_errors_only": true
+  },
+  "environment_paths": {
+    "main_project_root": "C:\\Users\\Genc\\Desktop\\Bob",
+    "long_term_memory_file": "C:\\Users\\Genc\\Desktop\\Bob\\memory\\long_term.json",
+    "session_history_file": "C:\\Users\\Genc\\Desktop\\Bob\\memory\\session_history.jsonl"
+  },
+  "constraints": {
+    "never_modify_critical_system_files_without_log": true,
+    "verify_imports_before_execution": true,
+    "catch_all_exceptions_and_log": true,
+    "no_dev_null_for_output": true
+  },
+  "user_preference_snapshot": {
+    "language": "Swedish",
+    "current_feeling": "very_anoyed",
+    "satisfaction_level": "extremely_low",
+    "demand_continuous_action": true,
+    "cause_of_dissatisfaction": "repeated_restarts_and_chatter"
+  },
+  "version": "1.0.0",
+  "updated_at": "2026-11-11T12:00:00Z"
+}
